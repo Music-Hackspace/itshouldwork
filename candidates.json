@@ -1,30 +1,30 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "Rivian's third sticker recall: the adventure EV that keeps mis-labelling its own door jamb",
-      "story": "On November 27, 2026, Rivian issued recall 26V761 — its third label-related recall in a short span — covering roughly 1,500 R1S, R1T, and newly launched R2 vehicles because tire placard stickers show the wrong tire specifications after the tires were swapped between build and delivery but the labels were never updated; the fix is mailing replacement stickers.",
-      "why_funny": "A company selling $70,000+ adventure-ready electric trucks has now recalled vehicles three separate times because it can't get the information on its own door-jamb sticker right.",
-      "alt": "Rivian R1T electric pickup truck with a distinctive blue and grey artistic wrap, plugged into an EV charger at a shopping mall parking lot in Torrance, California",
-      "source": "https://carbuzz.com/rivian-r1s-r1t-r2-recall-label-26v761-november-2026/",
-      "credit": "RykJ / Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "key": "2026-11-28-a"
+      "tagline": "Waymo's self-driving car: stopped dead by one orange traffic cone",
+      "story": "A Denver man discovered Waymo's autonomous cars halt whenever someone places traffic cones around them — exploiting the AI's safety training to respect construction-zone markers — and repeated the trick 30+ times, surrounding each car and then pelting it with eggs while it sat helpless; Waymo attributed roughly $2,000 in cleaning costs to the incidents, and prosecutors declined criminal charges, calling it a civil matter.",
+      "why_funny": "Waymo spent billions teaching its AI to navigate every road hazard a human driver encounters, then got outfoxed thirty consecutive times by the same orange cones sold at any hardware store for $8.",
+      "alt": "Waymo Ojai autonomous robotaxi waiting at a red light on Mission Street in San Francisco, 2026 — the same model a Denver man repeatedly trapped with orange traffic cones, exploiting Waymo's design to stop when surrounded by them",
+      "source": "https://electrek.co/2026/11/26/denver-man-cones-eggs-waymo-robotaxis/",
+      "credit": "Daniel Lu (User:dllu) / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "key": "2026-11-29-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "Allstate 'You're in Good Hands' — except the app, website, and roadside help",
-      "story": "On November 23, 2026, Allstate's entire digital stack — website, mobile app, and app-based roadside assistance — went dark for over four days through the Thanksgiving travel week, leaving customers unable to log in, file claims, pay bills, or call for roadside help; as of November 27 the company had not disclosed the cause, while its tagline has always been 'You're in Good Hands.'",
-      "why_funny": "An insurance company whose entire brand promise is reliability and peace of mind quietly became completely unreachable during the highest-stakes travel week of the year — with no explanation.",
-      "alt": "Person sitting on a sofa using a laptop showing the Allstate website with 'let's start an insurance quote' on screen, the same site that went dark for four days over Thanksgiving 2026",
-      "source": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
-      "credit": "Marcin Golba/NurPhoto / Getty Images / TechCrunch",
-      "license": "editorial — © Marcin Golba/NurPhoto/Getty Images",
-      "key": "2026-11-28-b"
+      "tagline": "Sold tickets to a Winter Wonderland; delivered a leaking warehouse with 5 stalls",
+      "story": "Organizers of the Kernow Christmas Market in Redruth, Cornwall promoted the event with AI-generated images showing warmly lit wooden stalls, festive decorations, and a packed Winter Wonderland; paying visitors arrived to find a cold concrete-floored warehouse with roughly five vendors, a pop-up tent selling nail art, a leaking roof, and a small plastic tree in the corner; the event was eventually cancelled and all bookings refunded.",
+      "why_funny": "The organizer admitted he used AI imagery to show a 'rough idea' of what the market could look like — meaning visitors bought tickets based on a hallucination and found out at the door.",
+      "alt": "Interior of the Kernow Christmas Market in Redruth, England, showing a nearly empty warehouse with a pop-up tent labelled 'Nails, Hair & More', bare concrete floors, and a sparse plastic Christmas tree — as broadcast by KTLA with the chyron 'Christmas Market's AI Fail'",
+      "source": "https://www.yahoo.com/news/world/articles/christmas-market-ai-advertising-fail-200513063.html",
+      "credit": "Kernow Christmas Market / Facebook via KTLA",
+      "license": "editorial — © Kernow Christmas Market / KTLA",
+      "key": "2026-11-29-b"
     }
   ]
 }
