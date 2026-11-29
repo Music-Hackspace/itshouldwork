@@ -1,6 +1,17 @@
 {
-  "count": 177,
+  "count": 178,
   "photos": [
+    {
+      "date": "2026-11-28",
+      "alt": "Person sitting on a sofa using a laptop showing the Allstate website with 'let's start an insurance quote' on screen, the same site that went dark for four days over Thanksgiving 2026",
+      "source": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
+      "credit": "Marcin Golba/NurPhoto / Getty Images / TechCrunch",
+      "license": "editorial \u2014 \u00a9 Marcin Golba/NurPhoto/Getty Images",
+      "story": "On November 23, 2026, Allstate's entire digital stack \u2014 website, mobile app, and app-based roadside assistance \u2014 went dark for over four days through the Thanksgiving travel week, leaving customers unable to log in, file claims, pay bills, or call for roadside help; as of November 27 the company had not disclosed the cause, while its tagline has always been 'You're in Good Hands.'",
+      "why_funny": "An insurance company whose entire brand promise is reliability and peace of mind quietly became completely unreachable during the highest-stakes travel week of the year \u2014 with no explanation.",
+      "id": "c137852d84",
+      "file": "archive/2026-11-28-c137852d84.jpg"
+    },
     {
       "date": "2026-11-27",
       "alt": "Windows 11 performance comparison graphic showing RAM usage before and after Microsoft freed nearly 900MB previously consumed by its own force-installed apps including Defender, OneDrive, and Microsoft 365",
