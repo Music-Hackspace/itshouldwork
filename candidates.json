@@ -1,30 +1,30 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "Waymo's self-driving car: stopped dead by one orange traffic cone",
-      "story": "A Denver man discovered Waymo's autonomous cars halt whenever someone places traffic cones around them — exploiting the AI's safety training to respect construction-zone markers — and repeated the trick 30+ times, surrounding each car and then pelting it with eggs while it sat helpless; Waymo attributed roughly $2,000 in cleaning costs to the incidents, and prosecutors declined criminal charges, calling it a civil matter.",
-      "why_funny": "Waymo spent billions teaching its AI to navigate every road hazard a human driver encounters, then got outfoxed thirty consecutive times by the same orange cones sold at any hardware store for $8.",
-      "alt": "Waymo Ojai autonomous robotaxi waiting at a red light on Mission Street in San Francisco, 2026 — the same model a Denver man repeatedly trapped with orange traffic cones, exploiting Waymo's design to stop when surrounded by them",
-      "source": "https://electrek.co/2026/11/26/denver-man-cones-eggs-waymo-robotaxis/",
-      "credit": "Daniel Lu (User:dllu) / Wikimedia Commons",
+      "tagline": "NYC spent $2B+ digitising its subway signals — then discovered nobody measured the actual tracks",
+      "story": "MTA's 2026 programme to upgrade five subway lines to computerised CBTC signals stalled when engineers discovered the contractor had entered inaccurate track-geometry survey data into the signal computer; test trains reported hills steeper and curves tighter than the system was told. The original plan to cut from legacy to new signals in a single day was quietly abandoned. None of the five upgrades will be ready before 2028, and the MTA's plan to fully modernise the 1904-era signal network — the whole thing — runs until 2050.",
+      "why_funny": "The company paid to computerise America's most famous subway first needed to know where the tracks were, and got that part wrong.",
+      "alt": "An R179 New York City subway F train stopped at Roosevelt Island station on Queens Boulevard, one of the lines whose $2 billion CBTC signal upgrade was delayed after the contractor entered inaccurate track survey data into the system",
+      "source": "https://nyc.streetsblog.org/2026/11/16/signal-problems-mta-reports-delays-on-multiple-cbtc-upgrade-projects-amid-data-center-threat",
+      "credit": "TheCatalyst31 / Wikimedia Commons",
       "license": "CC BY-SA 4.0",
-      "key": "2026-11-29-a"
+      "key": "2026-11-30-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "Sold tickets to a Winter Wonderland; delivered a leaking warehouse with 5 stalls",
-      "story": "Organizers of the Kernow Christmas Market in Redruth, Cornwall promoted the event with AI-generated images showing warmly lit wooden stalls, festive decorations, and a packed Winter Wonderland; paying visitors arrived to find a cold concrete-floored warehouse with roughly five vendors, a pop-up tent selling nail art, a leaking roof, and a small plastic tree in the corner; the event was eventually cancelled and all bookings refunded.",
-      "why_funny": "The organizer admitted he used AI imagery to show a 'rough idea' of what the market could look like — meaning visitors bought tickets based on a hallucination and found out at the door.",
-      "alt": "Interior of the Kernow Christmas Market in Redruth, England, showing a nearly empty warehouse with a pop-up tent labelled 'Nails, Hair & More', bare concrete floors, and a sparse plastic Christmas tree — as broadcast by KTLA with the chyron 'Christmas Market's AI Fail'",
-      "source": "https://www.yahoo.com/news/world/articles/christmas-market-ai-advertising-fail-200513063.html",
-      "credit": "Kernow Christmas Market / Facebook via KTLA",
-      "license": "editorial — © Kernow Christmas Market / KTLA",
-      "key": "2026-11-29-b"
+      "tagline": "Meta designed AI glasses to wear everywhere — 63 places have now banned them",
+      "story": "Meta's Ray-Ban smart glasses were marketed as AI wearables you'd wear all day everywhere; as of November 2026, they are restricted or banned in 1,240+ New York state court buildings, courts across England and Wales, schools in Victoria and Western Australia, US school districts in Florida and Michigan, UK cinemas (film piracy), swimming pools, SAT exam venues, South Korean exam venues, ICE federal offices, DEF CON, Soho House, Wetherspoons and NBA arenas — 63 bans across 11 jurisdictions according to one roundup, with an Amsterdam court also weighing a Dutch sales halt.",
+      "why_funny": "The entire design premise was 'AI glasses you wear everywhere' and the collective answer from everywhere is no.",
+      "alt": "Person wearing second-generation Ray-Ban Meta AI smart glasses outdoors — the same wearable now banned from courts, schools, cinemas, swimming pools, and exam venues across 11 jurisdictions",
+      "source": "https://www.ghacks.net/2026/11/30/schools-courts-and-pools-around-the-world-are-banning-metas-smart-glasses/",
+      "credit": "Tessa Bury / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "key": "2026-11-30-b"
     }
   ]
 }
