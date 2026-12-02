@@ -1,10 +1,10 @@
 {
   "file": "photo.jpg",
-  "date": "2026-11-29",
-  "alt": "Interior of the Kernow Christmas Market in Redruth, England, showing a nearly empty warehouse with a pop-up tent labelled 'Nails, Hair & More', bare concrete floors, and a sparse plastic Christmas tree \u2014 as broadcast by KTLA with the chyron 'Christmas Market's AI Fail'",
-  "source": "https://www.yahoo.com/news/world/articles/christmas-market-ai-advertising-fail-200513063.html",
-  "credit": "Kernow Christmas Market / Facebook via KTLA",
-  "license": "editorial \u2014 \u00a9 Kernow Christmas Market / KTLA",
-  "story": "Organizers of the Kernow Christmas Market in Redruth, Cornwall promoted the event with AI-generated images showing warmly lit wooden stalls, festive decorations, and a packed Winter Wonderland; paying visitors arrived to find a cold concrete-floored warehouse with roughly five vendors, a pop-up tent selling nail art, a leaking roof, and a small plastic tree in the corner; the event was eventually cancelled and all bookings refunded.",
-  "why_funny": "The organizer admitted he used AI imagery to show a 'rough idea' of what the market could look like \u2014 meaning visitors bought tickets based on a hallucination and found out at the door."
+  "date": "2026-11-30",
+  "alt": "An R179 New York City subway F train stopped at Roosevelt Island station on Queens Boulevard, one of the lines whose $2 billion CBTC signal upgrade was delayed after the contractor entered inaccurate track survey data into the system",
+  "source": "https://nyc.streetsblog.org/2026/11/16/signal-problems-mta-reports-delays-on-multiple-cbtc-upgrade-projects-amid-data-center-threat",
+  "credit": "TheCatalyst31 / Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "story": "MTA's 2026 programme to upgrade five subway lines to computerised CBTC signals stalled when engineers discovered the contractor had entered inaccurate track-geometry survey data into the signal computer; test trains reported hills steeper and curves tighter than the system was told. The original plan to cut from legacy to new signals in a single day was quietly abandoned. None of the five upgrades will be ready before 2028, and the MTA's plan to fully modernise the 1904-era signal network \u2014 the whole thing \u2014 runs until 2050.",
+  "why_funny": "The company paid to computerise America's most famous subway first needed to know where the tracks were, and got that part wrong."
 }
