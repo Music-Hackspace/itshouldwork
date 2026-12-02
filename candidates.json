@@ -1,30 +1,30 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "NYC spent $2B+ digitising its subway signals — then discovered nobody measured the actual tracks",
-      "story": "MTA's 2026 programme to upgrade five subway lines to computerised CBTC signals stalled when engineers discovered the contractor had entered inaccurate track-geometry survey data into the signal computer; test trains reported hills steeper and curves tighter than the system was told. The original plan to cut from legacy to new signals in a single day was quietly abandoned. None of the five upgrades will be ready before 2028, and the MTA's plan to fully modernise the 1904-era signal network — the whole thing — runs until 2050.",
-      "why_funny": "The company paid to computerise America's most famous subway first needed to know where the tracks were, and got that part wrong.",
-      "alt": "An R179 New York City subway F train stopped at Roosevelt Island station on Queens Boulevard, one of the lines whose $2 billion CBTC signal upgrade was delayed after the contractor entered inaccurate track survey data into the system",
-      "source": "https://nyc.streetsblog.org/2026/11/16/signal-problems-mta-reports-delays-on-multiple-cbtc-upgrade-projects-amid-data-center-threat",
-      "credit": "TheCatalyst31 / Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "key": "2026-11-30-a"
+      "tagline": "SpaceX is launching $19B of GPUs to orbit a year. Good luck repossessing them.",
+      "story": "On December 1, 2026, TechCrunch analysed SpaceX's plan to build orbital data centres: the company raised $40 billion in debt to buy Nvidia GPU chips and is seeking FCC authority to launch up to 1 million satellites carrying compute — a full constellation would need an estimated $4 trillion in chips; lenders who financed the purchase are reportedly concerned they cannot repossess any chip once it reaches orbit; and SpaceX's own S-1 warns its orbital AI plans depend on 'a sufficient number of AI chips significantly more than are currently available to us.'",
+      "why_funny": "SpaceX borrowed $40 billion for hardware that becomes legally un-collateralised the moment it clears the atmosphere — the ultimate asset you can't repossess.",
+      "alt": "SpaceX Falcon 9 rocket lifting off from Vandenberg Air Force Base during the Iridium-1 satellite launch — the same company now planning to send $19 billion worth of Nvidia GPU chips into orbit every year, out of reach of any lender",
+      "source": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "credit": "SpaceX (via Wikimedia Commons)",
+      "license": "CC0 1.0",
+      "key": "2026-12-02-a"
     },
     {
       "slot": "b",
-      "file": "candidate-b.jpg",
-      "tagline": "Meta designed AI glasses to wear everywhere — 63 places have now banned them",
-      "story": "Meta's Ray-Ban smart glasses were marketed as AI wearables you'd wear all day everywhere; as of November 2026, they are restricted or banned in 1,240+ New York state court buildings, courts across England and Wales, schools in Victoria and Western Australia, US school districts in Florida and Michigan, UK cinemas (film piracy), swimming pools, SAT exam venues, South Korean exam venues, ICE federal offices, DEF CON, Soho House, Wetherspoons and NBA arenas — 63 bans across 11 jurisdictions according to one roundup, with an Amsterdam court also weighing a Dutch sales halt.",
-      "why_funny": "The entire design premise was 'AI glasses you wear everywhere' and the collective answer from everywhere is no.",
-      "alt": "Person wearing second-generation Ray-Ban Meta AI smart glasses outdoors — the same wearable now banned from courts, schools, cinemas, swimming pools, and exam venues across 11 jurisdictions",
-      "source": "https://www.ghacks.net/2026/11/30/schools-courts-and-pools-around-the-world-are-banning-metas-smart-glasses/",
-      "credit": "Tessa Bury / Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "key": "2026-11-30-b"
+      "file": "candidate-b.png",
+      "tagline": "SpaceX bought Cursor for $60B, then immediately renamed it something nobody wanted",
+      "story": "On December 1, 2026, SpaceX renamed Cursor — the AI coding tool it bought for $60 billion — to 'Grok Build'; the cursor.com homepage now displays 'Cursor is now Grok Build' linking to grok.com/product/build; Business Insider reported 'People are confused at why Elon Musk ditched the Cursor name'; OpenAI had already cut off Cursor's access to its AI models in November after the acquisition; and the brand 'Cursor' — with its instantly recognisable arrow-cursor icon — was simply deleted.",
+      "why_funny": "Musk paid $60 billion for one of the most beloved brand names in AI tools, let OpenAI cut off its main AI models, then deleted the brand name too — the first thing SpaceX added to Cursor was a subtraction.",
+      "alt": "Official Cursor acquisition announcement image showing the Cursor logo — a 3D geometric arrow icon — beside the SpaceX logo, the moment the beloved AI coding tool lost its identity and name to become 'Grok Build'",
+      "source": "https://cursor.com/blog/joining-spacex",
+      "credit": "Cursor / SpaceX",
+      "license": "editorial — © Cursor / SpaceX",
+      "key": "2026-12-02-b"
     }
   ]
 }
