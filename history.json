@@ -1,6 +1,17 @@
 {
-  "count": 179,
+  "count": 180,
   "photos": [
+    {
+      "date": "2026-11-30",
+      "alt": "An R179 New York City subway F train stopped at Roosevelt Island station on Queens Boulevard, one of the lines whose $2 billion CBTC signal upgrade was delayed after the contractor entered inaccurate track survey data into the system",
+      "source": "https://nyc.streetsblog.org/2026/11/16/signal-problems-mta-reports-delays-on-multiple-cbtc-upgrade-projects-amid-data-center-threat",
+      "credit": "TheCatalyst31 / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "story": "MTA's 2026 programme to upgrade five subway lines to computerised CBTC signals stalled when engineers discovered the contractor had entered inaccurate track-geometry survey data into the signal computer; test trains reported hills steeper and curves tighter than the system was told. The original plan to cut from legacy to new signals in a single day was quietly abandoned. None of the five upgrades will be ready before 2028, and the MTA's plan to fully modernise the 1904-era signal network \u2014 the whole thing \u2014 runs until 2050.",
+      "why_funny": "The company paid to computerise America's most famous subway first needed to know where the tracks were, and got that part wrong.",
+      "id": "e673aff77b",
+      "file": "archive/2026-11-30-e673aff77b.jpg"
+    },
     {
       "date": "2026-11-29",
       "alt": "Interior of the Kernow Christmas Market in Redruth, England, showing a nearly empty warehouse with a pop-up tent labelled 'Nails, Hair & More', bare concrete floors, and a sparse plastic Christmas tree \u2014 as broadcast by KTLA with the chyron 'Christmas Market's AI Fail'",
