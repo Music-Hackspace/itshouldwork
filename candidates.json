@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "SpaceX is launching $19B of GPUs to orbit a year. Good luck repossessing them.",
-      "story": "On December 1, 2026, TechCrunch analysed SpaceX's plan to build orbital data centres: the company raised $40 billion in debt to buy Nvidia GPU chips and is seeking FCC authority to launch up to 1 million satellites carrying compute — a full constellation would need an estimated $4 trillion in chips; lenders who financed the purchase are reportedly concerned they cannot repossess any chip once it reaches orbit; and SpaceX's own S-1 warns its orbital AI plans depend on 'a sufficient number of AI chips significantly more than are currently available to us.'",
-      "why_funny": "SpaceX borrowed $40 billion for hardware that becomes legally un-collateralised the moment it clears the atmosphere — the ultimate asset you can't repossess.",
-      "alt": "SpaceX Falcon 9 rocket lifting off from Vandenberg Air Force Base during the Iridium-1 satellite launch — the same company now planning to send $19 billion worth of Nvidia GPU chips into orbit every year, out of reach of any lender",
-      "source": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "credit": "SpaceX (via Wikimedia Commons)",
-      "license": "CC0 1.0",
-      "key": "2026-12-02-a"
+      "tagline": "Samsung's new AI TV watches your couch so it knows when to press pause for you",
+      "story": "Samsung is unveiling TV-I at CES 2027 (Jan 6–9): a television with built-in cameras that detect when a viewer leaves the couch, auto-pause the show, and resume when they return; it can also recognise on-screen clothing for instant shopping; Samsung confirmed the product direction by filing UK trademarks for 'TVi Core', 'TVi Pro', and 'TVi Ultra' on December 2, 2026 — with one open question being whether advertisers could override the auto-pause during commercials.",
+      "why_funny": "TVs have shipped with a pause button for over 40 years; Samsung's answer is to add surveillance cameras so the TV can press it for you — and might not, if an advertiser is paying.",
+      "alt": "Samsung QLED flat-screen television on display at a consumer electronics event, the type of set Samsung will upgrade with AI cameras that watch the viewer's couch in its upcoming TV-I line",
+      "source": "https://www.koreajoongangdaily.com/business/samsungs-next-ai-tv-pauses-when-viewers-leave-the-couch/12977098",
+      "credit": "JeepersMedia / Flickr",
+      "license": "CC BY 2.0",
+      "key": "2026-12-03-a"
     },
     {
       "slot": "b",
-      "file": "candidate-b.png",
-      "tagline": "SpaceX bought Cursor for $60B, then immediately renamed it something nobody wanted",
-      "story": "On December 1, 2026, SpaceX renamed Cursor — the AI coding tool it bought for $60 billion — to 'Grok Build'; the cursor.com homepage now displays 'Cursor is now Grok Build' linking to grok.com/product/build; Business Insider reported 'People are confused at why Elon Musk ditched the Cursor name'; OpenAI had already cut off Cursor's access to its AI models in November after the acquisition; and the brand 'Cursor' — with its instantly recognisable arrow-cursor icon — was simply deleted.",
-      "why_funny": "Musk paid $60 billion for one of the most beloved brand names in AI tools, let OpenAI cut off its main AI models, then deleted the brand name too — the first thing SpaceX added to Cursor was a subtraction.",
-      "alt": "Official Cursor acquisition announcement image showing the Cursor logo — a 3D geometric arrow icon — beside the SpaceX logo, the moment the beloved AI coding tool lost its identity and name to become 'Grok Build'",
-      "source": "https://cursor.com/blog/joining-spacex",
-      "credit": "Cursor / SpaceX",
-      "license": "editorial — © Cursor / SpaceX",
-      "key": "2026-12-02-b"
+      "file": "candidate-b.jpg",
+      "tagline": "Meta's AI booking agent convinced UK restaurants to stop taking online bookings",
+      "story": "After Meta launched its Muse AI assistant in the UK on November 24, 2026 — enabling it to book restaurants on users' behalf — AI bots flooded booking platforms, one sending 200 API requests per hour around the clock; Resy banned all bots; award-winning Bouchon Racine went phone-only after its co-owner argued with a lifelike bot; and Jeremy King, owner of Simpson's in the Strand, said restaurants are now becoming 'more old-fashioned' in response.",
+      "why_funny": "Meta built an AI specifically to remove the friction of calling a restaurant to book a table, and UK restaurants responded by removing every digital booking channel and making people call the restaurant again.",
+      "alt": "The Bickerton Poacher, a traditional English country pub in Malpas, Cheshire — representative of the British restaurants and pubs that abandoned online booking and returned to phone-only reservations after Meta Muse's AI booking bots flooded UK reservation systems in November 2026",
+      "source": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "credit": "nikoretro / Flickr",
+      "license": "CC BY-SA 2.0",
+      "key": "2026-12-03-b"
     }
   ]
 }
