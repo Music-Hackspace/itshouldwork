@@ -1,6 +1,17 @@
 {
-  "count": 181,
+  "count": 182,
   "photos": [
+    {
+      "date": "2026-12-03",
+      "alt": "The Bickerton Poacher, a traditional English country pub in Malpas, Cheshire \u2014 representative of the British restaurants and pubs that abandoned online booking and returned to phone-only reservations after Meta Muse's AI booking bots flooded UK reservation systems in November 2026",
+      "source": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "credit": "nikoretro / Flickr",
+      "license": "CC BY-SA 2.0",
+      "story": "After Meta launched its Muse AI assistant in the UK on November 24, 2026 \u2014 enabling it to book restaurants on users' behalf \u2014 AI bots flooded booking platforms, one sending 200 API requests per hour around the clock; Resy banned all bots; award-winning Bouchon Racine went phone-only after its co-owner argued with a lifelike bot; and Jeremy King, owner of Simpson's in the Strand, said restaurants are now becoming 'more old-fashioned' in response.",
+      "why_funny": "Meta built an AI specifically to remove the friction of calling a restaurant to book a table, and UK restaurants responded by removing every digital booking channel and making people call the restaurant again.",
+      "id": "8a3a1b6776",
+      "file": "archive/2026-12-03-8a3a1b6776.jpg"
+    },
     {
       "date": "2026-12-02",
       "alt": "Official Cursor acquisition announcement image showing the Cursor logo \u2014 a 3D geometric arrow icon \u2014 beside the SpaceX logo, the moment the beloved AI coding tool lost its identity and name to become 'Grok Build'",
