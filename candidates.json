@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "Samsung's new AI TV watches your couch so it knows when to press pause for you",
-      "story": "Samsung is unveiling TV-I at CES 2027 (Jan 6–9): a television with built-in cameras that detect when a viewer leaves the couch, auto-pause the show, and resume when they return; it can also recognise on-screen clothing for instant shopping; Samsung confirmed the product direction by filing UK trademarks for 'TVi Core', 'TVi Pro', and 'TVi Ultra' on December 2, 2026 — with one open question being whether advertisers could override the auto-pause during commercials.",
-      "why_funny": "TVs have shipped with a pause button for over 40 years; Samsung's answer is to add surveillance cameras so the TV can press it for you — and might not, if an advertiser is paying.",
-      "alt": "Samsung QLED flat-screen television on display at a consumer electronics event, the type of set Samsung will upgrade with AI cameras that watch the viewer's couch in its upcoming TV-I line",
-      "source": "https://www.koreajoongangdaily.com/business/samsungs-next-ai-tv-pauses-when-viewers-leave-the-couch/12977098",
-      "credit": "JeepersMedia / Flickr",
-      "license": "CC BY 2.0",
-      "key": "2026-12-03-a"
+      "tagline": "LG's laundry-folding robot that fumbled its own CES demo is getting bipedal legs for the encore",
+      "story": "LG unveiled CLOiD at CES 2026 as a consumer 'Zero Labor Home' robot that could fold laundry; Engadget reported it moved 'very slowly' and Tom's Guide said the demo 'did not go well'; LG never announced availability or a price; on December 1–3, 2026 LG confirmed CLOiD is getting a bipedal world premiere at CES 2027 — an upgrade to a product that never shipped and that the reviewer's closing wish for it was simply to 'finish one household chore without falling over.'",
+      "why_funny": "LG's answer to 'our laundry robot couldn't fold laundry' was not to fix the laundry problem first, but to give the same unfinished project two legs so it can fail in a wider range of rooms.",
+      "alt": "LG CLOiD home robot at CES 2026 — a white humanoid robot with articulated arms and five-fingered hands folding laundry in a demo kitchen, marketed as the future of the 'Zero Labor Home'",
+      "source": "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/",
+      "credit": "Karissa Bell for Engadget / LG",
+      "license": "editorial — © Engadget / LG",
+      "key": "2026-12-04-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "Meta's AI booking agent convinced UK restaurants to stop taking online bookings",
-      "story": "After Meta launched its Muse AI assistant in the UK on November 24, 2026 — enabling it to book restaurants on users' behalf — AI bots flooded booking platforms, one sending 200 API requests per hour around the clock; Resy banned all bots; award-winning Bouchon Racine went phone-only after its co-owner argued with a lifelike bot; and Jeremy King, owner of Simpson's in the Strand, said restaurants are now becoming 'more old-fashioned' in response.",
-      "why_funny": "Meta built an AI specifically to remove the friction of calling a restaurant to book a table, and UK restaurants responded by removing every digital booking channel and making people call the restaurant again.",
-      "alt": "The Bickerton Poacher, a traditional English country pub in Malpas, Cheshire — representative of the British restaurants and pubs that abandoned online booking and returned to phone-only reservations after Meta Muse's AI booking bots flooded UK reservation systems in November 2026",
-      "source": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-      "credit": "nikoretro / Flickr",
+      "tagline": "Air France and KLM just agreed to rename their parent company 'Aravel' — which autocorrects to 'travel'",
+      "story": "Air France-KLM group announced November 29–December 3, 2026 that it will rebrand its parent company as 'Aravel Group' — a name combining 'Art of Travel' with an echo of the 1959 Caravelle jet; KLM (the world's oldest airline still operating under its original name, founded 1919) keeps its own brand, but the parent gets a name most people hear as a misspelled 'travel'; the new logo is an abstract 'A' meant to suggest an aircraft nose seen from above; the rebrand faces fierce internal opposition, needs shareholder approval in April 2027, and comes despite KLM employees and the Dutch government (an equity stakeholder) reportedly being nervous about it.",
+      "why_funny": "The company paid brand consultants to rename the parent of two of the world's most recognisable airline names — including the world's oldest still-active airline — and landed on 'Aravel', a word that most people assume is a misspelling until they're told it's intentional.",
+      "alt": "A KLM Boeing aircraft in its iconic blue-and-white livery with the crown logo being pushed back from the gate at Toronto Pearson International Airport, with an Air France Boeing 747 also visible at the terminal — representing the two iconic airline brands whose parent group is rebranding as 'Aravel Group'",
+      "source": "https://onemileatatime.com/news/air-france-klm-group-plans-name-change/",
+      "credit": "Can Pac Swire / Wikimedia Commons",
       "license": "CC BY-SA 2.0",
-      "key": "2026-12-03-b"
+      "key": "2026-12-04-b"
     }
   ]
 }
