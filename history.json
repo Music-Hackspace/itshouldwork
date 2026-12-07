@@ -1,6 +1,17 @@
 {
-  "count": 184,
+  "count": 185,
   "photos": [
+    {
+      "date": "2026-12-06",
+      "alt": "A flight departure board at Toronto Pearson International Airport during the FAA nationwide ground stop on November 13, 2026 \u2014 packed with cancelled and delayed US-bound flights caused by a single misconfigured router in El Dorado, Arkansas",
+      "source": "https://www.airtraveler.club/news/faa-blames-single-arkansas-router-ground-stop-canceled-12462-flights/",
+      "credit": "Dillan Payne / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "story": "On November 13, 2026 \u2014 after a first installation attempt at a remote FAA radio site in El Dorado, Arkansas had already failed on October 21 \u2014 technicians forced the same Juniper router online anyway; it flooded the FAA's national airspace network with signaling traffic, knocking out communications at 17 of 22 en route air traffic control centers and triggering the longest nationwide aviation ground stop since 2001: 12,462 flights cancelled or delayed; FAA Administrator Bedford told Congress on December 1 it entered service despite known configuration trouble.",
+      "why_funny": "The entire US aviation system turned out to have a single point of failure: one router in a small Arkansas city, which had already proven it didn't work three weeks earlier, and was installed anyway.",
+      "id": "4e2c5b3181",
+      "file": "archive/2026-12-06-4e2c5b3181.jpg"
+    },
     {
       "date": "2026-12-05",
       "alt": "Gold-coloured Tesla Cybercab with its dramatic butterfly door raised open in a Tesla showroom at Santana Row, Silicon Valley, revealing the futuristic interior with no pedals or steering wheel; the low-slung wedge-shaped autonomous taxi has fully enclosed smooth wheel covers and LED strip headlights, with a Cybertruck visible in the background",
