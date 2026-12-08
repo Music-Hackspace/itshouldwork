@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "The $2,195 AR glasses where AR stands for 'actually rebooting'",
-      "story": "Snap launched its Specs standalone AR glasses on December 3, 2026 — $2,195 of untethered spatial computing whose hand-tracking randomly fails mid-task, whose battery drops 60% in 30 minutes of use, whose AR windows don't line up with actual table surfaces, and which The New York Times blocked as a suspected bot when the reviewer tried to log into the cooking site.",
-      "why_funny": "Snap's entire pitch for Specs is that AR glasses are the future of computing replacing your phone — the reviewer's experience was that it couldn't survive one coffee-break session, couldn't recognise where the table was, and got banned from a recipe website.",
-      "alt": "Person wearing Snap Specs AR glasses with notably thick frames and bulbous black arms extending past the head, with the display's faint blue AR overlay visible in the lenses",
-      "source": "https://www.engadget.com/2334218/snap-specs-review/",
-      "credit": "9to5Mac",
-      "license": "editorial — © 9to5Mac",
-      "key": "2026-12-07-a"
+      "tagline": "Space data centers funded by a company whose only launchpad burned down in May.",
+      "story": "Blue Origin closed a $10 billion+ funding round on December 7, 2026 — valuing the company at $140 billion, with OpenAI, Nvidia, and Amazon among investors — partly to fund Project Sunrise, a proposed constellation of up to 51,600 orbital AI data centers; Blue Origin's only operational launch site at Space Launch Complex 36 was destroyed on May 28, 2026 when a New Glenn rocket named 'No, It's Necessary' exploded during a hot-fire test, and New Glenn is not expected to fly again until January 2027 at the earliest, with industry sources cited by Ars Technica saying the launchpad repair could take more than a year.",
+      "why_funny": "Bezos just raised $10 billion to put AI in orbit on the same week his only launch site is still a construction zone — nine months after his own rocket blew it up.",
+      "alt": "New Glenn rocket launching from Space Launch Complex 36 at Cape Canaveral on April 19, 2026, the same launch pad the rocket would destroy in a hot-fire explosion five weeks later.",
+      "source": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "credit": "Gwendolyn Kurzen / U.S. Space Force",
+      "license": "Public domain (U.S. government work)",
+      "key": "2026-12-08-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "$500 toothbrush was pulled from shelves for leaking when wet",
-      "story": "Dyson's CameraJet toothbrush launched September 1, 2026 at $499 with a built-in camera, water flosser, and AI — but its jet tube had a 0.4 mm tear that let water seep onto the electronics, killing units within seconds; Dyson pulled it from France, the US, UK, and Singapore within two weeks of launch and is now returning it to US stores the week of December 7.",
-      "why_funny": "A toothbrush whose entire engineering challenge is managing water in a wet environment had to be pulled from sale because water got into the wrong part — Dyson also engineered it to require brushing with your mouth open, which sprays the bathroom mirror.",
-      "alt": "Close-up of the Dyson CameraJet electric toothbrush brush head showing the tiny circular camera lens mounted centrally above the sonic bristle ring, with the water jet nozzle visible below",
-      "source": "https://www.engadget.com/2337993/dyson-camerajet-toothbrush-review/",
-      "credit": "Dyson / ShiftDelete.Net",
-      "license": "editorial — © Dyson",
-      "key": "2026-12-07-b"
+      "tagline": "The CK3 director used AI to write his DLC and had no one check the results.",
+      "story": "Alexander Oltner, game director on Crusader Kings 3, admitted on December 5, 2026 that he used AI to brainstorm and write events for the Silk & Silver DLC — and because his sign-off is final, the AI-assisted events skipped the second review other team members' work normally gets; he called the result 'significantly below our quality standards,' Steam reviews for the DLC are now Mostly Negative, and Paradox has promised to rewrite the affected events before Christmas.",
+      "why_funny": "The game that simulates managing an entire medieval empire had its own story events written by AI, supervised by the one person who was both author and final reviewer, so nobody told him they were bad until 18 million Steam users did.",
+      "alt": "Crusader Kings 3 Silk & Silver DLC promotional art showing six medieval characters — Byzantine nobles, crusaders, and Silk Road merchants — standing in a palatial hall with ornate columns and rugs.",
+      "source": "https://mp1st.com/news/crusader-kings-3-director-admits-ai-use-dlc",
+      "credit": "Paradox Interactive / mp1st.com",
+      "license": "editorial — © Paradox Interactive",
+      "key": "2026-12-08-b"
     }
   ]
 }
