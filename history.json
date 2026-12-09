@@ -1,6 +1,17 @@
 {
-  "count": 186,
+  "count": 187,
   "photos": [
+    {
+      "date": "2026-12-08",
+      "alt": "New Glenn rocket launching from Space Launch Complex 36 at Cape Canaveral on April 19, 2026, the same launch pad the rocket would destroy in a hot-fire explosion five weeks later.",
+      "source": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "credit": "Gwendolyn Kurzen / U.S. Space Force",
+      "license": "Public domain (U.S. government work)",
+      "story": "Blue Origin closed a $10 billion+ funding round on December 7, 2026 \u2014 valuing the company at $140 billion, with OpenAI, Nvidia, and Amazon among investors \u2014 partly to fund Project Sunrise, a proposed constellation of up to 51,600 orbital AI data centers; Blue Origin's only operational launch site at Space Launch Complex 36 was destroyed on May 28, 2026 when a New Glenn rocket named 'No, It's Necessary' exploded during a hot-fire test, and New Glenn is not expected to fly again until January 2027 at the earliest, with industry sources cited by Ars Technica saying the launchpad repair could take more than a year.",
+      "why_funny": "Bezos just raised $10 billion to put AI in orbit on the same week his only launch site is still a construction zone \u2014 nine months after his own rocket blew it up.",
+      "id": "75df05f791",
+      "file": "archive/2026-12-08-75df05f791.jpg"
+    },
     {
       "date": "2026-12-07",
       "alt": "Close-up of the Dyson CameraJet electric toothbrush brush head showing the tiny circular camera lens mounted centrally above the sonic bristle ring, with the water jet nozzle visible below",
