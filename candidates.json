@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "Architects saw Trump's AI promenade design — and said 'no thanks'",
-      "story": "Trump posted AI-generated concept images of a pedestrian promenade behind the Lincoln Memorial on Truth Social in December 2026; at least two DC architecture firms refused to work on the project after seeing the renderings, which CNN confirmed were AI-generated (detected via embedded watermarks), and which ignored surrounding roads, required safety features, pedestrian accessibility, and the actual geography of the site.",
-      "why_funny": "The official design process for a national landmark was: post an AI fantasy image on social media, ask architects to build it by end of day — the firms said no, and the AI doesn't account for roads or pedestrians.",
-      "alt": "AI-generated bird's-eye rendering of Trump's proposed Lincoln Memorial promenade, showing an ornate circular road surrounding the memorial and a sweeping waterfront platform with a fountain on the Potomac — labelled 'AI-GENERATED IMAGE' by ABC News",
-      "source": "https://abcnews.com/US/trump-shares-concept-images-proposed-lincoln-memorial-promenade/story?id=138717691",
-      "credit": "ABC News / Donald J. Trump / Truth Social",
-      "license": "editorial — © ABC News",
-      "key": "2026-12-13-a"
+      "tagline": "$3.3B airport train misses the Super Bowl happening in its own city",
+      "story": "LAX's automated SkyLink people-mover — $3.3 billion, four years behind schedule, $1.4 billion over budget — had its Dec 8 construction deadline extended to Feb 6, 2027; LA World Airports says passenger service won't start until early April, meaning the city hosting Super Bowl LXI on Feb 9, 2027 will have no airport rail link for the game.",
+      "why_funny": "A train built to solve LAX's traffic nightmare for the 2028 Olympics can't open in time for the event literally next door to its first station — the Super Bowl in Inglewood.",
+      "alt": "LAX SkyLink automated people-mover train during testing near Westchester in April 2026, with the Sheraton hotel visible in the background — the same train that has been 'testing' for years and still hasn't carried a single passenger",
+      "source": "https://news.bgov.com/california-brief/las-3-3-billion-airport-train-is-set-to-miss-the-super-bowl",
+      "credit": "Los Angeles World Airports / Wikimedia Commons",
+      "license": "Public domain (California government work)",
+      "key": "2026-12-14-a"
     },
     {
       "slot": "b",
-      "file": "candidate-b.png",
-      "tagline": "Smart bed got a firmware update — and went to sleep permanently",
-      "story": "In late November 2026, Eight Sleep pushed a firmware update to older Pod 3 and Pod 4 smart mattress covers; the update bricked a subset of Hub units so completely that the company cannot push another over-the-air fix — the beds are unresponsive. Eight Sleep is sending free replacement hardware, but some owners face a two-week wait with no temperature control.",
-      "why_funny": "A bed whose entire purpose is to track and optimise your sleep received a software update that made it incapable of doing anything — including accepting software updates — so the fix for the bricked smart beds is to mail you a new smart bed.",
-      "alt": "Eight Sleep Pod 5 smart mattress cover on a split-adjustable base, with blue and red thermal zones glowing across the surface and circular light waves emanating from the control hub — a futuristic product image for a bed whose firmware update left some units permanently unresponsive",
-      "source": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
-      "credit": "TechCrunch / Eight Sleep",
-      "license": "editorial — © TechCrunch / Eight Sleep",
-      "key": "2026-12-13-b"
+      "file": "candidate-b.webp",
+      "tagline": "Nothing spent weeks teasing its 'AI device' — it's earbuds with a subscription",
+      "story": "Nothing hyped a mysterious 'screenless AI-native product' for weeks; the Dec 8 reveal was earbuds ($199) bundled with a recording charging case and a subscription ($69.99–$149.99/year) for AI transcription features — reviewers immediately compared it to the failed Humane AI Pin.",
+      "why_funny": "After a month of teasers about an AI device so groundbreaking it had no screen, Nothing launched earbuds — where the 'AI' is a charging case you pay extra to actually use.",
+      "alt": "Nothing Ear (note) white earbuds floating above an open aluminium charging and recording case with pill-shaped LED indicators and a 'Talk' button — the product Nothing marketed for weeks as its first 'AI-native device'",
+      "source": "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/",
+      "credit": "AbsoluteGeeks / Nothing",
+      "license": "editorial — © AbsoluteGeeks / Nothing",
+      "key": "2026-12-14-b"
     }
   ]
 }
