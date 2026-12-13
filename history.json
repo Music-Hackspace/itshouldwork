@@ -1,6 +1,17 @@
 {
-  "count": 190,
+  "count": 191,
   "photos": [
+    {
+      "date": "2026-12-13",
+      "alt": "AI-generated bird's-eye rendering of Trump's proposed Lincoln Memorial promenade, showing an ornate circular road surrounding the memorial and a sweeping waterfront platform with a fountain on the Potomac \u2014 labelled 'AI-GENERATED IMAGE' by ABC News",
+      "source": "https://abcnews.com/US/trump-shares-concept-images-proposed-lincoln-memorial-promenade/story?id=138717691",
+      "credit": "ABC News / Donald J. Trump / Truth Social",
+      "license": "editorial \u2014 \u00a9 ABC News",
+      "story": "Trump posted AI-generated concept images of a pedestrian promenade behind the Lincoln Memorial on Truth Social in December 2026; at least two DC architecture firms refused to work on the project after seeing the renderings, which CNN confirmed were AI-generated (detected via embedded watermarks), and which ignored surrounding roads, required safety features, pedestrian accessibility, and the actual geography of the site.",
+      "why_funny": "The official design process for a national landmark was: post an AI fantasy image on social media, ask architects to build it by end of day \u2014 the firms said no, and the AI doesn't account for roads or pedestrians.",
+      "id": "eed9151021",
+      "file": "archive/2026-12-13-eed9151021.jpg"
+    },
     {
       "date": "2026-12-12",
       "alt": "Construction of the new White House ballroom event hall, showing the steel-framed structure under construction on the South Lawn in June 2026",
