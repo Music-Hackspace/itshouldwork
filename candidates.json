@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "World's biggest turbine blade snaps off — again. Vestas: 'no design flaw'",
-      "story": "Vestas's V236-15MW — the world's most powerful offshore wind turbine, with 115-metre blades — lost a blade at the Hollandse Kust West farm in December 2026, the second failure in under five months (first: July 2026, Germany); Vestas shares fell 14.5% and the company's official response is that there is 'no design flaw.'",
-      "why_funny": "The official position on a 115-metre blade repeatedly snapping off the world's flagship turbine is that nothing is wrong with the design — analysts say the lack of a flaw is 'probable' while the losses are 'definitely coming.'",
-      "alt": "Close-up of large white Vestas wind turbine blades against a bright sky, showing the enormous scale of the blade assembly on the same V236 model whose 115-metre blades have now detached twice in five months",
-      "source": "https://maritime-executive.com/article/second-vesta-15mw-wind-turbine-blade-breaks-causing-investor-concern",
-      "credit": "Arriva436 / Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "key": "2026-12-15-a"
+      "tagline": "Apple's OLED MacBook flickers 62× worse than its predecessor — now 1-in-3 users gets headaches",
+      "story": "Apple's first OLED MacBook Pro (M5 Pro/Max, launched November 2026) uses pulse-width modulation at just 240Hz to control brightness below 100% — compared to 14,880Hz on the previous mini-LED model, making it 62× worse for flicker sensitivity. One in three users report headaches, dizziness, or nausea within 30 minutes of use. Apple confirmed in December 2026 that it is 'investigating.' Replacement displays cost $1,143–$1,275 — for a laptop starting at $2,899.",
+      "why_funny": "Apple spent years perfecting a mini-LED display that barely flickered, then replaced it with an OLED that flickers so aggressively that one-third of users feel sick — and the company's response is to sell replacement screens for nearly half the price of the laptop itself.",
+      "alt": "Apple MacBook Pro 14-inch M5 in Space Black, the model whose OLED display flickers at 240Hz below maximum brightness, causing headaches and nausea in roughly one in three users",
+      "source": "https://www.macworld.com/article/3308658/apple-wants-to-know-why-people-are-getting-sick-from-the-macbook-pro.html",
+      "credit": "AzureSaturn / Wikimedia Commons",
+      "license": "CC0 1.0",
+      "key": "2026-12-16-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "Ferrari's first-ever EV launched in the wrong color. The CEO agrees.",
-      "story": "Ferrari's first EV, the Luce, launched in a pale baby blue so unmemorable that social media compared it to a Nissan Leaf — causing an 8% stock crash in 24 hours; in December 2026 CEO Benedetto Vigna confirmed: 'we got the color wrong, full stop.' The car sold out anyway.",
-      "why_funny": "The brand so identified with red that it defines the word chose leaf-blue for its historic first electric car, watched its stock crater, then had its own CEO publicly admit the colour was wrong — while still selling every unit.",
-      "alt": "Ferrari Luce electric grand tourer in 'Azzurro La Plata' pale blue, the colour Ferrari CEO Benedetto Vigna later admitted was the wrong choice for the brand's first-ever EV launch",
-      "source": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/",
-      "credit": "Ferrari / autoevolution",
-      "license": "editorial — © Ferrari / autoevolution",
-      "key": "2026-12-15-b"
+      "tagline": "Google Pixel 10a wins inaugural 'Should've Been a Software Update' phone award",
+      "story": "Tech Advisor created a new award category for 2026 — 'Should've Been a Software Update' — and handed the first trophy to the Google Pixel 10a. Compared to the Pixel 9a, the changes are: Gorilla Glass 7i (up from 3), 300 nits brighter display, 30W wired charging (up from 23W), 10W wireless (up from 7.5W), and a 3g weight reduction. The Tensor G4 chip stays, there is still no telephoto camera and no Qi2, and the price quietly rose from $499 to $599.",
+      "why_funny": "Google released a 'new' phone so incremental that a journalist had to invent a whole new award category to describe it — and the award's very name is the most accurate product review a phone has ever received.",
+      "alt": "Google Pixel 10a smartphone shown with Tech Advisor's 'Should've Been a Software Update' Phone of the Year 2026 award graphic — the inaugural winner of the category",
+      "source": "https://www.techadvisor.com/article/3309906/tech-advisor-awards-2026-2027-best-shouldve-been-a-software-update-phone.html",
+      "credit": "Tech Advisor",
+      "license": "editorial — © Tech Advisor",
+      "key": "2026-12-16-b"
     }
   ]
 }
