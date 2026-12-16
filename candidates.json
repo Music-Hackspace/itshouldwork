@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "Apple's OLED MacBook flickers 62× worse than its predecessor — now 1-in-3 users gets headaches",
-      "story": "Apple's first OLED MacBook Pro (M5 Pro/Max, launched November 2026) uses pulse-width modulation at just 240Hz to control brightness below 100% — compared to 14,880Hz on the previous mini-LED model, making it 62× worse for flicker sensitivity. One in three users report headaches, dizziness, or nausea within 30 minutes of use. Apple confirmed in December 2026 that it is 'investigating.' Replacement displays cost $1,143–$1,275 — for a laptop starting at $2,899.",
-      "why_funny": "Apple spent years perfecting a mini-LED display that barely flickered, then replaced it with an OLED that flickers so aggressively that one-third of users feel sick — and the company's response is to sell replacement screens for nearly half the price of the laptop itself.",
-      "alt": "Apple MacBook Pro 14-inch M5 in Space Black, the model whose OLED display flickers at 240Hz below maximum brightness, causing headaches and nausea in roughly one in three users",
-      "source": "https://www.macworld.com/article/3308658/apple-wants-to-know-why-people-are-getting-sick-from-the-macbook-pro.html",
-      "credit": "AzureSaturn / Wikimedia Commons",
-      "license": "CC0 1.0",
-      "key": "2026-12-16-a"
+      "tagline": "HONOR gave a smartphone a 200MP robot arm that physically nods at your outfit",
+      "story": "HONOR's Robot Phone, launched in China in August 2026, conceals a motorised titanium robotic arm inside the back of the handset. When deployed, the arm carries a 200MP primary camera with four degrees of freedom — it pans, tilts, rolls, and bobs expressively. HONOR's AI assistant Yoyo controls the arm autonomously: it can track faces, react to your expressions, 'peek' around objects, move in time with music, and physically nod at outfit choices. The arm folds flush into a raised compartment when not in use. The phone also packs a second 200MP periscope telephoto on a fixed mount, plus a 50MP ultra-wide, and was co-developed with cinema camera maker ARRI. It launched at a price that has not been officially confirmed for Western markets.",
+      "why_funny": "Every phone maker is in a camera arms race, but HONOR took that metaphor literally and bolted a robot arm to a smartphone. The arm can physically nod at people — which means your phone now has opinions and the motorised hardware to express them.",
+      "alt": "Honor Robot Phone lying on a surface with its titanium robotic arm extended, showing the 200MP camera gimbal mechanism deployed away from the back of the handset",
+      "source": "https://www.dezeen.com/?p=2302125",
+      "credit": "茅野ふたば / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "key": "2026-12-17-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "Google Pixel 10a wins inaugural 'Should've Been a Software Update' phone award",
-      "story": "Tech Advisor created a new award category for 2026 — 'Should've Been a Software Update' — and handed the first trophy to the Google Pixel 10a. Compared to the Pixel 9a, the changes are: Gorilla Glass 7i (up from 3), 300 nits brighter display, 30W wired charging (up from 23W), 10W wireless (up from 7.5W), and a 3g weight reduction. The Tensor G4 chip stays, there is still no telephoto camera and no Qi2, and the price quietly rose from $499 to $599.",
-      "why_funny": "Google released a 'new' phone so incremental that a journalist had to invent a whole new award category to describe it — and the award's very name is the most accurate product review a phone has ever received.",
-      "alt": "Google Pixel 10a smartphone shown with Tech Advisor's 'Should've Been a Software Update' Phone of the Year 2026 award graphic — the inaugural winner of the category",
-      "source": "https://www.techadvisor.com/article/3309906/tech-advisor-awards-2026-2027-best-shouldve-been-a-software-update-phone.html",
-      "credit": "Tech Advisor",
-      "license": "editorial — © Tech Advisor",
-      "key": "2026-12-16-b"
+      "tagline": "SharkNinja's $200 answer to Dyson: a hairdryer with two handles instead of one",
+      "story": "SharkNinja's Shark Jet, launched December 2026, reinvents the hairdryer by adding a second handle. The two grips meet at the bottom to form a D-shaped closed loop — the straight rear handle suits sweeping air over most of the hair, while the curved front grip sits just below the nozzle for targeting one section at a time. The whole thing is under six inches tall, dual-voltage, claims 85 mph airspeed and nine-minute drying times, and retails for $199.99. Dezeen summarised the breakthrough in its headline: 'SharkNinja reinvents hairdryer with two handles instead of one.'",
+      "why_funny": "The hairdryer has existed since the 1920s. For a hundred years the solution was: one handle, point at hair. SharkNinja's innovation is a second handle. The press release calls it a reinvention.",
+      "alt": "Shark Jet hairdryer by SharkNinja showing its D-shaped double-handle design, where a curved front grip and a straight rear grip join at the bottom to form a closed loop, the entire unit under six inches tall",
+      "source": "https://www.yankodesign.com/2026/12/05/shark-jet-hair-dryer-lets-you-switch-grips-for-tricky-angles/",
+      "credit": "Yanko Design / SharkNinja",
+      "license": "editorial — © SharkNinja",
+      "key": "2026-12-17-b"
     }
   ]
 }
