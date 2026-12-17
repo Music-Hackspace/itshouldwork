@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
-      "file": "candidate-a.jpg",
-      "tagline": "HONOR gave a smartphone a 200MP robot arm that physically nods at your outfit",
-      "story": "HONOR's Robot Phone, launched in China in August 2026, conceals a motorised titanium robotic arm inside the back of the handset. When deployed, the arm carries a 200MP primary camera with four degrees of freedom — it pans, tilts, rolls, and bobs expressively. HONOR's AI assistant Yoyo controls the arm autonomously: it can track faces, react to your expressions, 'peek' around objects, move in time with music, and physically nod at outfit choices. The arm folds flush into a raised compartment when not in use. The phone also packs a second 200MP periscope telephoto on a fixed mount, plus a 50MP ultra-wide, and was co-developed with cinema camera maker ARRI. It launched at a price that has not been officially confirmed for Western markets.",
-      "why_funny": "Every phone maker is in a camera arms race, but HONOR took that metaphor literally and bolted a robot arm to a smartphone. The arm can physically nod at people — which means your phone now has opinions and the motorised hardware to express them.",
-      "alt": "Honor Robot Phone lying on a surface with its titanium robotic arm extended, showing the 200MP camera gimbal mechanism deployed away from the back of the handset",
-      "source": "https://www.dezeen.com/?p=2302125",
-      "credit": "茅野ふたば / Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "key": "2026-12-17-a"
+      "file": "candidate-a.webp",
+      "tagline": "Coca-Cola's rebrand made Coke Zero look identical to regular Coke",
+      "story": "In July 2026, Coca-Cola rebranded everything under 'one seamless visual identity' — Coke Zero now shares the same red-and-white scheme as Classic, with only a small black ribbon to distinguish them. Four months later, executives defending the change to Fast Company while an Australian flight attendant says she has 'lost count of how many wrong Cokes' she's handed out, and diabetics report they can no longer tell the cans apart at a glance.",
+      "why_funny": "The brief was 'make it look more Coca-Cola.' The result is a product designed to be confused with another product — which happens to have sugar in it.",
+      "alt": "Coca-Cola Classic and Coke Zero Sugar cans side by side in the new 2026 branding, both red-and-white with nearly identical labeling",
+      "source": "https://www.fastcompany.com/91657314/coke-rebrand-detail-arden-square",
+      "credit": "Coca-Cola (via creativebloq.com / freeyork.org)",
+      "license": "editorial — © Coca-Cola",
+      "key": "2026-12-18-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "SharkNinja's $200 answer to Dyson: a hairdryer with two handles instead of one",
-      "story": "SharkNinja's Shark Jet, launched December 2026, reinvents the hairdryer by adding a second handle. The two grips meet at the bottom to form a D-shaped closed loop — the straight rear handle suits sweeping air over most of the hair, while the curved front grip sits just below the nozzle for targeting one section at a time. The whole thing is under six inches tall, dual-voltage, claims 85 mph airspeed and nine-minute drying times, and retails for $199.99. Dezeen summarised the breakthrough in its headline: 'SharkNinja reinvents hairdryer with two handles instead of one.'",
-      "why_funny": "The hairdryer has existed since the 1920s. For a hundred years the solution was: one handle, point at hair. SharkNinja's innovation is a second handle. The press release calls it a reinvention.",
-      "alt": "Shark Jet hairdryer by SharkNinja showing its D-shaped double-handle design, where a curved front grip and a straight rear grip join at the bottom to form a closed loop, the entire unit under six inches tall",
-      "source": "https://www.yankodesign.com/2026/12/05/shark-jet-hair-dryer-lets-you-switch-grips-for-tricky-angles/",
-      "credit": "Yanko Design / SharkNinja",
-      "license": "editorial — © SharkNinja",
-      "key": "2026-12-17-b"
+      "tagline": "Sage's £280 smart toaster re-solves the problem pop-ups nailed 100 years ago",
+      "story": "Sage Appliances launched the Eye Q toaster, a £280 appliance with optical sensors that monitor bread colour up to 10 times per second and automatically eject the toast at your chosen shade — custom-engineered to survive being regularly grilled. Dezeen named it one of 2026's weirdest gadgets. The pop-up toaster, which uses a spring and a bimetallic strip to prevent burning, was introduced in 1926.",
+      "why_funny": "One hundred years after the pop-up mechanism solved 'don't burn the toast,' Sage had to custom-engineer sensors that survive being regularly grilled, all to replicate what a 1920s spring already does — for 20 times the price.",
+      "alt": "Sage Eye Q colour-sensing toaster in brushed stainless steel, a sleek two-slice appliance with a minimal ceramic top panel showing shade-selector buttons",
+      "source": "https://www.dezeen.com/2026/09/16/eye-q-toaster-colour-sensor-sage-appliances/",
+      "credit": "Dezeen / Sage Appliances",
+      "license": "editorial — © Sage Appliances",
+      "key": "2026-12-18-b"
     }
   ]
 }
