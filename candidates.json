@@ -4,26 +4,26 @@
   "candidates": [
     {
       "slot": "a",
-      "file": "candidate-a.webp",
-      "tagline": "Coca-Cola's rebrand made Coke Zero look identical to regular Coke",
-      "story": "In July 2026, Coca-Cola rebranded everything under 'one seamless visual identity' — Coke Zero now shares the same red-and-white scheme as Classic, with only a small black ribbon to distinguish them. Four months later, executives defending the change to Fast Company while an Australian flight attendant says she has 'lost count of how many wrong Cokes' she's handed out, and diabetics report they can no longer tell the cans apart at a glance.",
-      "why_funny": "The brief was 'make it look more Coca-Cola.' The result is a product designed to be confused with another product — which happens to have sugar in it.",
-      "alt": "Coca-Cola Classic and Coke Zero Sugar cans side by side in the new 2026 branding, both red-and-white with nearly identical labeling",
-      "source": "https://www.fastcompany.com/91657314/coke-rebrand-detail-arden-square",
-      "credit": "Coca-Cola (via creativebloq.com / freeyork.org)",
-      "license": "editorial — © Coca-Cola",
+      "file": "candidate-a.jpg",
+      "tagline": "An EEG cap for your dog — 86% accurate at detecting whether it's happy to see you",
+      "story": "Woofen, announced for CES 2027 (December 2026), is a 170g EEG cap that straps to a dog's head with 8 channels of gel-free electrodes. It samples at 2,000 Hz, tracks mood (positive/neutral/negative at 86% accuracy), pain levels, sleep cycles, and focus — trained on 480,000 EEG recordings from 33 breeds. Its maker notes it is 'not a medical product.' Kickstarter planned Q2 2027.",
+      "why_funny": "Medical-grade EEG hardware developed over decades to diagnose human neurological disorders has been miniaturised, strapped onto a Labrador, and is now deployed to find out if the dog is having a 'positive' Thursday.",
+      "alt": "White Labrador dog sitting upright wearing a Woofen EEG brain-monitoring cap with round electrode nodes on top, dressed in a brown and green striped polo shirt, looking thoughtfully to one side",
+      "source": "https://www.notebookcheck.net/Woofen-making-global-debut-at-CES-EEG-cap-to-track-dog-health-and-sleep.1477605.0.html",
+      "credit": "Woofen / Notebookcheck.net",
+      "license": "editorial — © Woofen",
       "key": "2026-12-18-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "Sage's £280 smart toaster re-solves the problem pop-ups nailed 100 years ago",
-      "story": "Sage Appliances launched the Eye Q toaster, a £280 appliance with optical sensors that monitor bread colour up to 10 times per second and automatically eject the toast at your chosen shade — custom-engineered to survive being regularly grilled. Dezeen named it one of 2026's weirdest gadgets. The pop-up toaster, which uses a spring and a bimetallic strip to prevent burning, was introduced in 1926.",
-      "why_funny": "One hundred years after the pop-up mechanism solved 'don't burn the toast,' Sage had to custom-engineer sensors that survive being regularly grilled, all to replicate what a 1920s spring already does — for 20 times the price.",
-      "alt": "Sage Eye Q colour-sensing toaster in brushed stainless steel, a sleek two-slice appliance with a minimal ceramic top panel showing shade-selector buttons",
-      "source": "https://www.dezeen.com/2026/09/16/eye-q-toaster-colour-sensor-sage-appliances/",
-      "credit": "Dezeen / Sage Appliances",
-      "license": "editorial — © Sage Appliances",
+      "tagline": "Faraday Future couldn't deliver an EV — so here's its $89K robot reading a hot dog menu",
+      "story": "In December 2026, Faraday Future's subsidiary FF EAI Robotics walked its $89,000 'Futurist' humanoid robot down Fifth Avenue in New York City, operated by the company's CTO using a handheld remote control. The robot is not autonomous. It stood at a street food cart, did a Charleston, and was pitched as a parenting aide with built-in ChatGPT to help children with homework. About a dozen full-size units have been sold.",
+      "why_funny": "Faraday Future, the EV startup that promised luxury electric cars for a decade and barely delivered any, now steers an $89K robot around a New York hot dog stand with a TV remote and calls it the future of childcare.",
+      "alt": "White and black humanoid Faraday Future Futurist robot standing at a New York City street food vendor cart showing mozzarella sticks and pretzels on its menu, while a bewildered businessman in a suit walks past",
+      "source": "https://www.enca.com/lifestyle/humanoid-ai-robot-seeks-win-over-skeptical-new-yorkers",
+      "credit": "AFP / ENCA",
+      "license": "editorial — © AFP",
       "key": "2026-12-18-b"
     }
   ]
