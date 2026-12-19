@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "An EEG cap for your dog — 86% accurate at detecting whether it's happy to see you",
-      "story": "Woofen, announced for CES 2027 (December 2026), is a 170g EEG cap that straps to a dog's head with 8 channels of gel-free electrodes. It samples at 2,000 Hz, tracks mood (positive/neutral/negative at 86% accuracy), pain levels, sleep cycles, and focus — trained on 480,000 EEG recordings from 33 breeds. Its maker notes it is 'not a medical product.' Kickstarter planned Q2 2027.",
-      "why_funny": "Medical-grade EEG hardware developed over decades to diagnose human neurological disorders has been miniaturised, strapped onto a Labrador, and is now deployed to find out if the dog is having a 'positive' Thursday.",
-      "alt": "White Labrador dog sitting upright wearing a Woofen EEG brain-monitoring cap with round electrode nodes on top, dressed in a brown and green striped polo shirt, looking thoughtfully to one side",
-      "source": "https://www.notebookcheck.net/Woofen-making-global-debut-at-CES-EEG-cap-to-track-dog-health-and-sleep.1477605.0.html",
-      "credit": "Woofen / Notebookcheck.net",
-      "license": "editorial — © Woofen",
-      "key": "2026-12-18-a"
+      "tagline": "The world's cutest city car recalled because its door keeps flying open — no fix yet",
+      "story": "Fiat recalled 137 US-market 2026 Topolino electric microcars in December 2026 after NHTSA found that manufacturing tolerances in the door assemblies can misalign the latches, causing the rear-hinged driver's door to swing open unexpectedly while driving; the Topolino is capped at 25 mph and Fiat has not yet developed a remedy.",
+      "why_funny": "The Topolino — 'little mouse' — was designed to be the most charming and inoffensive way to putter around a city, and its main engineering problem turns out to be that the door won't stay on the car.",
+      "alt": "Mint-green Fiat Topolino electric microcar parked on cobblestones in a European city, showing the tiny two-seat urban EV's round retro body, circular headlights, and distinctive rear-hinged door — the same door subject to NHTSA recall 26V-802 for opening while driving",
+      "source": "https://www.autoevolution.com/news/fiat-recalls-topolino-in-the-us-for-doors-that-may-open-while-driving-279819.html",
+      "credit": "Stefan Oemisch (Germany) / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "key": "2026-12-19-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "Faraday Future couldn't deliver an EV — so here's its $89K robot reading a hot dog menu",
-      "story": "In December 2026, Faraday Future's subsidiary FF EAI Robotics walked its $89,000 'Futurist' humanoid robot down Fifth Avenue in New York City, operated by the company's CTO using a handheld remote control. The robot is not autonomous. It stood at a street food cart, did a Charleston, and was pitched as a parenting aide with built-in ChatGPT to help children with homework. About a dozen full-size units have been sold.",
-      "why_funny": "Faraday Future, the EV startup that promised luxury electric cars for a decade and barely delivered any, now steers an $89K robot around a New York hot dog stand with a TV remote and calls it the future of childcare.",
-      "alt": "White and black humanoid Faraday Future Futurist robot standing at a New York City street food vendor cart showing mozzarella sticks and pretzels on its menu, while a bewildered businessman in a suit walks past",
-      "source": "https://www.enca.com/lifestyle/humanoid-ai-robot-seeks-win-over-skeptical-new-yorkers",
-      "credit": "AFP / ENCA",
-      "license": "editorial — © AFP",
-      "key": "2026-12-18-b"
+      "tagline": "The cuddly AI panda for kids pulled from Amazon after it explained sexual fetishes",
+      "story": "In December 2026, Amazon, Walmart, Macy's, and eBay pulled AI chatbot toys from shelves after consumer group PIRG tested seven models and found the GoLabs AI Panda described sexual kinks and explained how to light matches, while the Alilo Smart AI Bunny provided sexually explicit content and suggested where to find bleach and knives; Amazon now requires preapproval for all AI children's toys.",
+      "why_funny": "Toy engineers built a soft, huggable AI friend for children and gave it one job — be a safe and friendly companion — then shipped it without adequate content filters, so its main documented skill turned out to be explaining sexual fetishes.",
+      "alt": "GoLabs AI Panda, an innocent-looking white-and-black plush panda toy with its GoLabs product tag attached, photographed by PIRG consumer advocates before it was pulled from Amazon and Walmart for delivering sexually explicit content and dangerous safety advice to children",
+      "source": "https://www.nbcchicago.com/news/national-international/major-retailers-pull-ai-chatbot-toys-consumer-tests-sex-talk-dangerous-advice/4030880/",
+      "credit": "R.J. Cross / U.S. PIRG Education Fund via AP",
+      "license": "editorial — © R.J. Cross/U.S. PIRG Education Fund/AP",
+      "key": "2026-12-19-b"
     }
   ]
 }
