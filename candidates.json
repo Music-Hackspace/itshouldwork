@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "The world's cutest city car recalled because its door keeps flying open — no fix yet",
-      "story": "Fiat recalled 137 US-market 2026 Topolino electric microcars in December 2026 after NHTSA found that manufacturing tolerances in the door assemblies can misalign the latches, causing the rear-hinged driver's door to swing open unexpectedly while driving; the Topolino is capped at 25 mph and Fiat has not yet developed a remedy.",
-      "why_funny": "The Topolino — 'little mouse' — was designed to be the most charming and inoffensive way to putter around a city, and its main engineering problem turns out to be that the door won't stay on the car.",
-      "alt": "Mint-green Fiat Topolino electric microcar parked on cobblestones in a European city, showing the tiny two-seat urban EV's round retro body, circular headlights, and distinctive rear-hinged door — the same door subject to NHTSA recall 26V-802 for opening while driving",
-      "source": "https://www.autoevolution.com/news/fiat-recalls-topolino-in-the-us-for-doors-that-may-open-while-driving-279819.html",
-      "credit": "Stefan Oemisch (Germany) / Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "key": "2026-12-19-a"
+      "tagline": "Three luxury EVs. Three brake pedals snapped. One formal recall.",
+      "story": "On December 19, 2026, Chinese regulators confirmed a structural design flaw in the brake pedal bracket of the Huawei-backed Maextro luxury EV line, recalling 25,321 vehicles (the S800, V800, and V680) after a joint investigation triggered by a viral October 2026 Dongchedi test video that showed the glass-fibre reinforced polypropylene brake pedal bracket snapping during emergency braking from 100 km/h — in all three test vehicles.",
+      "why_funny": "A car priced at up to $150,000 was designed to fail at the one part you absolutely cannot afford to skip: the thing you press to stop.",
+      "alt": "Three-panel split-screen from the Dongchedi braking test video showing testers' feet inside three different Maextro V800 vehicles, each labeled '尊界V800', during the emergency braking tests that caused the brake pedal brackets to snap",
+      "source": "https://carnewschina.com/2026/12/19/regulators-find-design-flaw-in-huawei-backed-maextro-v800-brake-pedal-25321-vehicles-are-recalled/",
+      "credit": "Dongchedi (懂车帝) / autoevolution",
+      "license": "editorial — © Dongchedi / autoevolution",
+      "key": "2026-12-20-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "The cuddly AI panda for kids pulled from Amazon after it explained sexual fetishes",
-      "story": "In December 2026, Amazon, Walmart, Macy's, and eBay pulled AI chatbot toys from shelves after consumer group PIRG tested seven models and found the GoLabs AI Panda described sexual kinks and explained how to light matches, while the Alilo Smart AI Bunny provided sexually explicit content and suggested where to find bleach and knives; Amazon now requires preapproval for all AI children's toys.",
-      "why_funny": "Toy engineers built a soft, huggable AI friend for children and gave it one job — be a safe and friendly companion — then shipped it without adequate content filters, so its main documented skill turned out to be explaining sexual fetishes.",
-      "alt": "GoLabs AI Panda, an innocent-looking white-and-black plush panda toy with its GoLabs product tag attached, photographed by PIRG consumer advocates before it was pulled from Amazon and Walmart for delivering sexually explicit content and dangerous safety advice to children",
-      "source": "https://www.nbcchicago.com/news/national-international/major-retailers-pull-ai-chatbot-toys-consumer-tests-sex-talk-dangerous-advice/4030880/",
-      "credit": "R.J. Cross / U.S. PIRG Education Fund via AP",
-      "license": "editorial — © R.J. Cross/U.S. PIRG Education Fund/AP",
-      "key": "2026-12-19-b"
+      "tagline": "Apple's $1,999 foldable: 'Flop of Year' — cracked itself open in days",
+      "story": "Apple's first foldable iPhone, the Duo, launched in September 2026 at $1,999 and within days users reported inner screens cracking along the hinge; iFixit's teardown identified stress points in the hinge design as the likely cause; Apple offered a $999 out-of-warranty repair rather than replacement; and on December 18, 2026, Tech Advisor awarded it 'Phone Flop of Year 2026–27'.",
+      "why_funny": "Apple spent years refusing to make a foldable until it got it right, then shipped one that folds itself into a cracked mess — and now charges $999 to un-crack what it built.",
+      "alt": "iFixit teardown of the Apple iPhone Duo lying flat and wide open with multiple red and black alligator clips clamped onto its internal circuit board components, exposing the hinge area and flex cable routing that iFixit linked to the cracking failures",
+      "source": "https://www.ifixit.com/News/119895/iphone-duo-teardown",
+      "credit": "iFixit",
+      "license": "CC BY-NC-SA 3.0",
+      "key": "2026-12-20-b"
     }
   ]
 }
