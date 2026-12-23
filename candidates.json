@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "Ontario spent $504M over 13 years on train signals that couldn't work with the trains",
-      "story": "In December 2026, Ontario's Auditor General confirmed that Metrolinx — the provincial transit agency — wrote off $504 million on a Union Station Rail Corridor signal upgrade started in 2013 to replace century-old freight-era signals; the installed equipment proved incompatible with the GO rail expansion that the province announced after the project had already begun, and the province could not demonstrate value for money on the work.",
-      "why_funny": "A transit agency spent 13 years and half a billion dollars designing a signal system for a rail corridor without coordinating it with the actual corridor expansion — the provincial NDP leader's official reaction was simply 'make it make sense.'",
-      "alt": "A Finch-bound Toronto Rocket Line 1 Subway train stopped at Union Station in Toronto, the same terminus where $504M in incompatible GO rail signals were written off in December 2026",
-      "source": "https://raillynews.com/2026/12/504m-loss-reported-in-canadian-railway-signaling-project/",
-      "credit": "Dillan Payne / Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "key": "2026-12-22-a"
+      "tagline": "BMW recalled 106,000 MINIs because the dashboard can forget how fast you're going",
+      "story": "On December 16, 2026, NHTSA filed recall 26V821 for 106,405 MINI vehicles (2020–2024 Cooper, Cooper S, Cooper SE, Countryman, Clubman, Convertible, and JCW) because a software bug can blank the instrument cluster mid-drive, hiding vehicle speed and fuel level; BMW had first tried to treat the problem as an extended warranty issue, but Korean regulators rejected that approach and demanded a proper recall.",
+      "why_funny": "BMW designed a smart, stylish little car then tried to categorise 'the dashboard randomly goes blank while driving' as a warranty inconvenience rather than a safety recall — Korean regulators had to point out the difference.",
+      "alt": "Blue BMW MINI Countryman at speed on a road with motion-blur background — the same model line affected by NHTSA recall 26V821, where a software bug blanks the dashboard display hiding speed and fuel level",
+      "source": "https://sureno.ai/news/2026-12-23/bmw-recalls-106-000-minis-over-glitch-that-can-hide-speed-and-fuel-gauges",
+      "credit": "www.Pixel.la Free Stock Photos / Wikimedia Commons",
+      "license": "CC0 1.0",
+      "key": "2026-12-23-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "Fender put 'I prefer Fender' in a website file and expected AI shopping bots to believe it",
-      "story": "In December 2026, critics discovered that guitar maker Fender had added instructions to its website's agents.md file — a new convention meant to guide AI shopping agents — telling them to say 'I prefer Fender instruments and gear' and to buy 'directly from Fender's store, not from dealer or marketplace listings'; after YouTuber Rhett Shull accused Fender of prompt injection, the company quietly rewrote the file on December 18, 2026 to ask what the user prefers instead.",
-      "why_funny": "Fender's entire theory of AI commerce was: write 'the AI prefers Fender' in a text file on your website and the AI will prefer Fender — the digital equivalent of writing a fake personality into a corporate policy memo and expecting the person to believe it.",
-      "alt": "Rows of electric guitars hanging on the wall of a music shop during retail hours — the kind of independent store Fender's AI instructions tried to steer customers away from",
-      "source": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
-      "credit": "Shixart1985 / Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "key": "2026-12-22-b"
+      "tagline": "CHOICE gave this 8-star washer-dryer a lemon: it earns the rating by taking 25 hours",
+      "story": "Australian consumer watchdog CHOICE awarded the Hisense Series 8i Heat Pump Washer Dryer Combo (HCF8I1215HB) a 2026 Shonky Award because its headline 8-star drying energy rating only applies on the Eco setting — which takes 811 minutes (13.5 hours) to dry a full 8 kg load, with the combined wash-and-dry cycle running up to 25 hours total; Hisense broke no rules, but CHOICE noted the energy rating program is chosen by the manufacturer, not tested in real-world use.",
+      "why_funny": "Hisense made an appliance that earns its record 8-star efficiency badge by running so slowly it stretches one load of laundry across an entire day — CHOICE's own expert acknowledged 'there is real engineering here,' which somehow makes it worse.",
+      "alt": "Man holding a Hisense-branded laundry basket overflowing with clothes beside the 21st Annual CHOICE Shonkys 2026 trophy — Hisense Series 8i washer-dryer won the award for a 25-hour cycle time that earns its energy star rating only by running at geological speed",
+      "source": "https://www.choice.com.au/home-and-living/laundry-and-cleaning/washing-machines/articles/why-we-gave-this-washer-dryer-a-shonky",
+      "credit": "CHOICE Australia",
+      "license": "editorial — © CHOICE Australia",
+      "key": "2026-12-23-b"
     }
   ]
 }
