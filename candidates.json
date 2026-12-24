@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "BMW recalled 106,000 MINIs because the dashboard can forget how fast you're going",
-      "story": "On December 16, 2026, NHTSA filed recall 26V821 for 106,405 MINI vehicles (2020–2024 Cooper, Cooper S, Cooper SE, Countryman, Clubman, Convertible, and JCW) because a software bug can blank the instrument cluster mid-drive, hiding vehicle speed and fuel level; BMW had first tried to treat the problem as an extended warranty issue, but Korean regulators rejected that approach and demanded a proper recall.",
-      "why_funny": "BMW designed a smart, stylish little car then tried to categorise 'the dashboard randomly goes blank while driving' as a warranty inconvenience rather than a safety recall — Korean regulators had to point out the difference.",
-      "alt": "Blue BMW MINI Countryman at speed on a road with motion-blur background — the same model line affected by NHTSA recall 26V821, where a software bug blanks the dashboard display hiding speed and fuel level",
-      "source": "https://sureno.ai/news/2026-12-23/bmw-recalls-106-000-minis-over-glitch-that-can-hide-speed-and-fuel-gauges",
-      "credit": "www.Pixel.la Free Stock Photos / Wikimedia Commons",
-      "license": "CC0 1.0",
-      "key": "2026-12-23-a"
+      "tagline": "Apple built a watch to recap your convos — it recapped everyone else's too",
+      "story": "Apple delayed the public release of Siri Recap and Live Rewind — Audio Intelligence features for the Apple Watch Series 12 that listen to ambient audio around the wearer to summarize conversations — after 404 Media reported the features were overhearing bystanders who never consented, and New Hampshire's attorney general opened an inquiry into whether they violate the state's recording-consent law.",
+      "why_funny": "Apple's entire brand identity is 'What happens on your iPhone, stays on your iPhone' — the company that turned privacy into a marketing category shipped a watch designed to remember your conversations, and it remembered everyone else's conversations too.",
+      "alt": "Gold aluminum Apple Watch Series 12 with a magenta Sport Band — the same model whose Siri Recap and Live Rewind AI features were delayed in December 2026 after the watch proved to be listening to and summarising the conversations of bystanders who never consented to being recorded",
+      "source": "https://digitaltrends.com/wearables/apple-delays-siri-recap-and-live-rewind-after-reports-of-apple-wach-overhearing-a-little-too-much",
+      "credit": "Piperpet / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "key": "2026-12-24-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "CHOICE gave this 8-star washer-dryer a lemon: it earns the rating by taking 25 hours",
-      "story": "Australian consumer watchdog CHOICE awarded the Hisense Series 8i Heat Pump Washer Dryer Combo (HCF8I1215HB) a 2026 Shonky Award because its headline 8-star drying energy rating only applies on the Eco setting — which takes 811 minutes (13.5 hours) to dry a full 8 kg load, with the combined wash-and-dry cycle running up to 25 hours total; Hisense broke no rules, but CHOICE noted the energy rating program is chosen by the manufacturer, not tested in real-world use.",
-      "why_funny": "Hisense made an appliance that earns its record 8-star efficiency badge by running so slowly it stretches one load of laundry across an entire day — CHOICE's own expert acknowledged 'there is real engineering here,' which somehow makes it worse.",
-      "alt": "Man holding a Hisense-branded laundry basket overflowing with clothes beside the 21st Annual CHOICE Shonkys 2026 trophy — Hisense Series 8i washer-dryer won the award for a 25-hour cycle time that earns its energy star rating only by running at geological speed",
-      "source": "https://www.choice.com.au/home-and-living/laundry-and-cleaning/washing-machines/articles/why-we-gave-this-washer-dryer-a-shonky",
-      "credit": "CHOICE Australia",
-      "license": "editorial — © CHOICE Australia",
-      "key": "2026-12-23-b"
+      "tagline": "Dutch court bans Meta glasses: the recording LED is too small to notice",
+      "story": "The Amsterdam District Court ruled on December 24, 2026 that Meta must immediately stop selling its Ray-Ban Meta smart glasses in the Netherlands, with fines of €100,000 per day for non-compliance, finding that the glasses' discreet Wayfarer design and an insufficiently reliable recording-indicator LED make it too easy to film bystanders covertly — the court rejected Meta's argument that individual users should bear responsibility, holding Meta responsible for 'offering the glasses without sufficiently effective safeguards.'",
+      "why_funny": "Meta's entire marketing pitch was that its smart glasses look just like regular Wayfarers — and the court agreed, ruling that they look so much like ordinary sunglasses that the people being filmed cannot tell they are being recorded, which is precisely the problem.",
+      "alt": "Person wearing Ray-Ban Meta second-generation smart glasses outdoors — the same model line a Dutch court ruled on December 24, 2026 must be pulled from sale in the Netherlands, finding their Wayfarer design and tiny recording-indicator LED make covert filming of bystanders too easy",
+      "source": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands",
+      "credit": "Tessa Bury / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "key": "2026-12-24-b"
     }
   ]
 }
