@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "Apple built a watch to recap your convos — it recapped everyone else's too",
-      "story": "Apple delayed the public release of Siri Recap and Live Rewind — Audio Intelligence features for the Apple Watch Series 12 that listen to ambient audio around the wearer to summarize conversations — after 404 Media reported the features were overhearing bystanders who never consented, and New Hampshire's attorney general opened an inquiry into whether they violate the state's recording-consent law.",
-      "why_funny": "Apple's entire brand identity is 'What happens on your iPhone, stays on your iPhone' — the company that turned privacy into a marketing category shipped a watch designed to remember your conversations, and it remembered everyone else's conversations too.",
-      "alt": "Gold aluminum Apple Watch Series 12 with a magenta Sport Band — the same model whose Siri Recap and Live Rewind AI features were delayed in December 2026 after the watch proved to be listening to and summarising the conversations of bystanders who never consented to being recorded",
-      "source": "https://digitaltrends.com/wearables/apple-delays-siri-recap-and-live-rewind-after-reports-of-apple-wach-overhearing-a-little-too-much",
-      "credit": "Piperpet / Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "key": "2026-12-24-a"
+      "tagline": "Russian humanoid robot quits snow-clearing job, drops shovel, walks off",
+      "story": "On December 24, 2026, a humanoid robot named Syoma abandoned its snow-clearing assignment outside the Volga Store 64 electronics shop in Saratov, Russia, dropping its shovel and walking away; cold temperatures may have drained its battery and slowed its motors, though some reports suggest the stunt was staged for publicity.",
+      "why_funny": "Humanoid robots were promised as the future of outdoor labor, but Syoma lasted about one shift of snow-shoveling in Russia before the weather apparently beat it — either the design failed in the cold, or the marketing department decided that watching it quit was better advertising.",
+      "alt": "Humanoid robot Syoma holding a snow shovel outside electronics store Volga Store 64 in Saratov, Russia, moments before abandoning its snow-clearing assignment",
+      "source": "https://inshorts.com/en/news/video-shows-robot-running-away-from-snow-clearing-job-in-russia-1798100324933",
+      "credit": "YouTube / viral video (via inshorts.com)",
+      "license": "editorial — © unknown (viral video)",
+      "key": "2026-12-25-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "Dutch court bans Meta glasses: the recording LED is too small to notice",
-      "story": "The Amsterdam District Court ruled on December 24, 2026 that Meta must immediately stop selling its Ray-Ban Meta smart glasses in the Netherlands, with fines of €100,000 per day for non-compliance, finding that the glasses' discreet Wayfarer design and an insufficiently reliable recording-indicator LED make it too easy to film bystanders covertly — the court rejected Meta's argument that individual users should bear responsibility, holding Meta responsible for 'offering the glasses without sufficiently effective safeguards.'",
-      "why_funny": "Meta's entire marketing pitch was that its smart glasses look just like regular Wayfarers — and the court agreed, ruling that they look so much like ordinary sunglasses that the people being filmed cannot tell they are being recorded, which is precisely the problem.",
-      "alt": "Person wearing Ray-Ban Meta second-generation smart glasses outdoors — the same model line a Dutch court ruled on December 24, 2026 must be pulled from sale in the Netherlands, finding their Wayfarer design and tiny recording-indicator LED make covert filming of bystanders too easy",
-      "source": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands",
-      "credit": "Tessa Bury / Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "key": "2026-12-24-b"
+      "tagline": "18 years, $126B later, California's bullet train still hasn't laid a single rail",
+      "story": "California's high-speed rail project, approved by voters in 2008 at an estimated $33-45B cost with trains promised by 2020, missed its December 2026 deadline to lay any steel rail; contractor A&K Railroad Materials is still struggling to certify its welds in Colorado, governor Gavin Newsom will leave office in January without a single rail laid, and total projected costs have ballooned to $126B+ for a scaled-back plan.",
+      "why_funny": "Voters approved a train that was supposed to cost $33 billion and run to San Francisco by 2020; eighteen years later, the project has built impressive concrete viaducts in the Central Valley, but the contractor tasked with delivering the actual rails still can't weld them to safety standards.",
+      "alt": "Aerial view of California High-Speed Rail Cedar Viaduct under construction south of Fresno in the Central Valley, showing the elevated concrete guideway structure with no tracks installed",
+      "source": "https://calmatters.org/california-divide/2026/12/california-high-speed-rail-wont-meet-target-to-lay-track-this-year/",
+      "credit": "California High-Speed Rail Authority / Wikimedia Commons",
+      "license": "Public domain (California government work)",
+      "key": "2026-12-25-b"
     }
   ]
 }
