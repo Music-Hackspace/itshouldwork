@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "Russian humanoid robot quits snow-clearing job, drops shovel, walks off",
-      "story": "On December 24, 2026, a humanoid robot named Syoma abandoned its snow-clearing assignment outside the Volga Store 64 electronics shop in Saratov, Russia, dropping its shovel and walking away; cold temperatures may have drained its battery and slowed its motors, though some reports suggest the stunt was staged for publicity.",
-      "why_funny": "Humanoid robots were promised as the future of outdoor labor, but Syoma lasted about one shift of snow-shoveling in Russia before the weather apparently beat it — either the design failed in the cold, or the marketing department decided that watching it quit was better advertising.",
-      "alt": "Humanoid robot Syoma holding a snow shovel outside electronics store Volga Store 64 in Saratov, Russia, moments before abandoning its snow-clearing assignment",
-      "source": "https://inshorts.com/en/news/video-shows-robot-running-away-from-snow-clearing-job-in-russia-1798100324933",
-      "credit": "YouTube / viral video (via inshorts.com)",
-      "license": "editorial — © unknown (viral video)",
-      "key": "2026-12-25-a"
+      "tagline": "Half of all China's 2026 car recalls: Tesla, for forgetting door labels",
+      "story": "Motor1 reported on December 25, 2026 that Tesla accounted for 52.8% of China's 10.819 million vehicle recall entries in 2026 — primarily from two August 21 recalls covering 2.97 million vehicles because interior emergency door-release handle markings were inadequately visible under China's new GB 48001-2026 standard, and 2.74 million vehicles for driver-attention monitoring software; door emergency-opening defects were the single biggest recall category across all 56 Chinese automakers in 2026.",
+      "why_funny": "Tesla's whole pitch is that over-the-air software updates mean it never needs old-fashioned recalls — it turned out China counts OTA pushes as formal recalls anyway, and the year's #1 problem category wasn't software at all but insufficient stickers on the door you'd need to escape in an emergency.",
+      "alt": "Tesla Model Y electric vehicle photographed from the front in Guangdong, Dongguan, China — one of approximately 5.7 million Teslas covered by Chinese recall entries in 2026, mostly for inadequate interior emergency door-release markings",
+      "source": "https://www.motor1.com/news/820053/china-recall-figure-explained/",
+      "credit": "メイド理世 / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "key": "2026-12-26-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "18 years, $126B later, California's bullet train still hasn't laid a single rail",
-      "story": "California's high-speed rail project, approved by voters in 2008 at an estimated $33-45B cost with trains promised by 2020, missed its December 2026 deadline to lay any steel rail; contractor A&K Railroad Materials is still struggling to certify its welds in Colorado, governor Gavin Newsom will leave office in January without a single rail laid, and total projected costs have ballooned to $126B+ for a scaled-back plan.",
-      "why_funny": "Voters approved a train that was supposed to cost $33 billion and run to San Francisco by 2020; eighteen years later, the project has built impressive concrete viaducts in the Central Valley, but the contractor tasked with delivering the actual rails still can't weld them to safety standards.",
-      "alt": "Aerial view of California High-Speed Rail Cedar Viaduct under construction south of Fresno in the Central Valley, showing the elevated concrete guideway structure with no tracks installed",
-      "source": "https://calmatters.org/california-divide/2026/12/california-high-speed-rail-wont-meet-target-to-lay-track-this-year/",
-      "credit": "California High-Speed Rail Authority / Wikimedia Commons",
-      "license": "Public domain (California government work)",
-      "key": "2026-12-25-b"
+      "tagline": "London Eye's Christmas ad: a pod floating above London with no way in",
+      "story": "On December 19–21, 2026, Merlin Entertainments' Christmas campaign for the London Eye drew viral mockery on social media after critics accused it of using AI-generated imagery depicting a viewing pod floating impossibly above London's skyline with no support structure and no visible entry point — an ad for an attraction whose entire appeal is boarding a real capsule on the world's most famous observation wheel.",
+      "why_funny": "Merlin asked someone (or something) to show why you should visit their famous ride and got back a sealed bubble floating unsupported above the Thames — the ad for 'see London from our pods' shows a pod you apparently cannot board.",
+      "alt": "Merlin Entertainments Christmas campaign image for the London Eye, showing a viewing pod floating impossibly above London's skyline with no wheel structure or visible support — the image widely accused of being AI-generated slop",
+      "source": "https://www.creativebloq.com/news/even-the-london-eye-is-getting-ai-slop-allegations",
+      "credit": "Merlin Entertainments / Creative Bloq",
+      "license": "editorial — © Merlin Entertainments",
+      "key": "2026-12-26-b"
     }
   ]
 }
