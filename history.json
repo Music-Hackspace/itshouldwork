@@ -1,6 +1,17 @@
 {
-  "count": 205,
+  "count": 206,
   "photos": [
+    {
+      "date": "2026-12-27",
+      "alt": "Windows 11 Notepad application with AI writing tools \u2014 Write, Rewrite, and Summarize \u2014 alongside Paint's Image Creator, both showing Microsoft 365 subscription prompts in a December 2026 Windows 11 update",
+      "source": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/",
+      "credit": "Windows Latest",
+      "license": "editorial \u2014 \u00a9 Windows Latest",
+      "story": "A December 2026 Windows 11 update (build 26300.10253) now requires a Microsoft account sign-in to access AI tools in Paint and Notepad \u2014 and a full Microsoft 365 subscription (from $9.99/month) for Notepad's seven AI writing aids including Write, Rewrite and Summarize, plus Paint's Image Creator; both apps have been account-free and subscription-free since Windows 1.0 launched in 1985.",
+      "why_funny": "Notepad's entire design for 41 years has been to do as little as possible \u2014 no fonts, no spell check, no features \u2014 and Microsoft's AI answer to 'what can Notepad do now?' is apparently 'summarise your text, for $9.99 a month.'",
+      "id": "b9ec43373e",
+      "file": "archive/2026-12-27-b9ec43373e.jpg"
+    },
     {
       "date": "2026-12-26",
       "alt": "Merlin Entertainments Christmas campaign image for the London Eye, showing a viewing pod floating impossibly above London's skyline with no wheel structure or visible support \u2014 the image widely accused of being AI-generated slop",
