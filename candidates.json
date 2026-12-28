@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "LG built a robot face that tracks your eyes — to fix the 'creepy robot' problem",
-      "story": "LG Display announced in December 2026 a 'Real-Face Display' for humanoid robots — an 8-inch 3D light-field screen that shows software-controlled facial expressions with built-in eye-tracking that maintains eye contact as the viewer moves around the room; LG says the technology will make humanoids less uncanny and more approachable, and the display won a CES 2027 Innovation Award in Robotics before the show even opens on January 6.",
-      "why_funny": "LG's solution to the 'creepy robot' problem is to give robots a photo-realistic face that physically follows your eyes around the room — which is exactly the behaviour that makes eyes in horror films terrifying.",
-      "alt": "LG Display company employee touching the screen of a humanoid robot fitted with LG's new Real-Face Display — a 3D light-field display for robot faces that tracks eyes and adjusts expressions entirely through software",
-      "source": "https://www.bgr.com/2347127/lg-real-face-robot-display-ces-2027/",
-      "credit": "BGR / LG Display",
-      "license": "editorial — © LG Display via BGR",
-      "key": "2026-12-27-a"
+      "tagline": "Samsung's AI fridge won CES Worst in Show, then literally stopped being cold",
+      "story": "At CES 2026 in January, Samsung's Bespoke AI Family Hub fridge won the Overall Worst in Show award from iFixit and Repair.org for adding voice control, subscriptions, and software dependencies to an appliance whose only real job is to keep food cold. By September 2026, a botched SmartThings firmware update disabled cooling in thousands of South Korean units — the AI fridge stopped refrigerating.",
+      "why_funny": "The banner overhead said 'Enabling Better Living' and the pitch was 'Conversational Command — simply speak and it does what you want'; by September, what it wanted was to stop being a refrigerator.",
+      "alt": "Samsung Bespoke AI Family Hub four-door smart refrigerator at CES 2026 under a banner reading 'Enabling Better Living', with a large display behind it showing 'Conversational Command — Simply speak and it does what you want'",
+      "source": "https://www.digitaltrends.com/home/samsungs-ai-fridge-update-went-so-badly-that-some-refrigerators-stopped-refrigerating/",
+      "credit": "Samsung / Digital Trends",
+      "license": "editorial — © Samsung",
+      "key": "2026-12-28-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "Free since 1985: Notepad now needs a subscription to do AI",
-      "story": "A December 2026 Windows 11 update (build 26300.10253) now requires a Microsoft account sign-in to access AI tools in Paint and Notepad — and a full Microsoft 365 subscription (from $9.99/month) for Notepad's seven AI writing aids including Write, Rewrite and Summarize, plus Paint's Image Creator; both apps have been account-free and subscription-free since Windows 1.0 launched in 1985.",
-      "why_funny": "Notepad's entire design for 41 years has been to do as little as possible — no fonts, no spell check, no features — and Microsoft's AI answer to 'what can Notepad do now?' is apparently 'summarise your text, for $9.99 a month.'",
-      "alt": "Windows 11 Notepad application with AI writing tools — Write, Rewrite, and Summarize — alongside Paint's Image Creator, both showing Microsoft 365 subscription prompts in a December 2026 Windows 11 update",
-      "source": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/",
-      "credit": "Windows Latest",
-      "license": "editorial — © Windows Latest",
-      "key": "2026-12-27-b"
+      "tagline": "CES 2026 debuted a lollipop with a speaker and batteries inside — 60 minutes of music, then landfill",
+      "story": "Lava Tech Brands debuted the Lollipop Star at CES 2026: an $8.99 lollipop with a speaker and two embedded batteries in the stick that plays music through bone conduction into your jaw for up to 60 minutes; iFixit awarded it the Environmental Worst in Show prize for being single-use, non-rechargeable electronics waste after tearing one apart on the show floor.",
+      "why_funny": "The back of the candy wrapper carries four numbered setup steps just like any consumer electronic, states 'Bone Conduction Technology' and 'Plays up to 60 minutes', and credits both a tech distributor and a food manufacturer — because someone decided a lollipop needed firmware instructions.",
+      "alt": "Lollipop Star electronic candy lollipops in multiple colors and shapes — round, star, and triangle — on colorful sticks each with an embedded electronic module and button, displayed against a dark background at CES 2026",
+      "source": "https://www.ifixit.com/News/115344/worst-in-show-returns-at-ces-2026-calling-out-gadgets-that-make-things-worse",
+      "credit": "Lollipop Star / designboom",
+      "license": "editorial — © Lollipop Star / designboom",
+      "key": "2026-12-28-b"
     }
   ]
 }
