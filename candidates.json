@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
-      "file": "candidate-a.jpg",
-      "tagline": "Samsung's AI fridge won CES Worst in Show, then literally stopped being cold",
-      "story": "At CES 2026 in January, Samsung's Bespoke AI Family Hub fridge won the Overall Worst in Show award from iFixit and Repair.org for adding voice control, subscriptions, and software dependencies to an appliance whose only real job is to keep food cold. By September 2026, a botched SmartThings firmware update disabled cooling in thousands of South Korean units — the AI fridge stopped refrigerating.",
-      "why_funny": "The banner overhead said 'Enabling Better Living' and the pitch was 'Conversational Command — simply speak and it does what you want'; by September, what it wanted was to stop being a refrigerator.",
-      "alt": "Samsung Bespoke AI Family Hub four-door smart refrigerator at CES 2026 under a banner reading 'Enabling Better Living', with a large display behind it showing 'Conversational Command — Simply speak and it does what you want'",
-      "source": "https://www.digitaltrends.com/home/samsungs-ai-fridge-update-went-so-badly-that-some-refrigerators-stopped-refrigerating/",
-      "credit": "Samsung / Digital Trends",
-      "license": "editorial — © Samsung",
-      "key": "2026-12-28-a"
+      "file": "candidate-a.png",
+      "tagline": "Startup says your dog needs a brain scanner to know if they're happy",
+      "story": "Woofen announced an 8-channel gel-free EEG cap for dogs in December 2026, debuting at CES 2027 (January 6–9), claiming 86% accuracy at classifying a dog's mood as 'positive, neutral, or negative' — trained on 480,000 recordings from 33 breeds; no price announced, Kickstarter planned for Q2 2027.",
+      "why_funny": "Humans have spent millennia learning to read dogs' emotions from their tail and ears, but apparently what was really missing was a 170-gram helmet with 8 electrodes and an AI to tell you your Lab is 'neutral.'",
+      "alt": "Yellow Labrador Retriever walking indoors with a white Woofen EEG brain-monitoring cap fitted over its head, the cap covered with circular gel-free electrode sensors, while a woman kneels beside it",
+      "source": "https://giznewsdaily.com/woofen-to-make-global-debut-at-ces-2027-with-eeg-cap-for-dog-health",
+      "credit": "Woofen / Inkorr.com",
+      "license": "editorial — © Woofen",
+      "key": "2026-12-29-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "CES 2026 debuted a lollipop with a speaker and batteries inside — 60 minutes of music, then landfill",
-      "story": "Lava Tech Brands debuted the Lollipop Star at CES 2026: an $8.99 lollipop with a speaker and two embedded batteries in the stick that plays music through bone conduction into your jaw for up to 60 minutes; iFixit awarded it the Environmental Worst in Show prize for being single-use, non-rechargeable electronics waste after tearing one apart on the show floor.",
-      "why_funny": "The back of the candy wrapper carries four numbered setup steps just like any consumer electronic, states 'Bone Conduction Technology' and 'Plays up to 60 minutes', and credits both a tech distributor and a food manufacturer — because someone decided a lollipop needed firmware instructions.",
-      "alt": "Lollipop Star electronic candy lollipops in multiple colors and shapes — round, star, and triangle — on colorful sticks each with an embedded electronic module and button, displayed against a dark background at CES 2026",
-      "source": "https://www.ifixit.com/News/115344/worst-in-show-returns-at-ces-2026-calling-out-gadgets-that-make-things-worse",
-      "credit": "Lollipop Star / designboom",
-      "license": "editorial — © Lollipop Star / designboom",
-      "key": "2026-12-28-b"
+      "tagline": "The 'physical copy' of GTA 6 has no disc — just a download code and an empty slot",
+      "story": "Rockstar launched GTA 6 on November 19, 2026 with a 'Physical (Code-in-Box)' PS5 edition — the box holds a download code, an empty disc slot, and a poster; some Christmas 2026 gift recipients found codes missing or already redeemed, and in Japan the codes expire 170 days after purchase.",
+      "why_funny": "The most-anticipated game launch in a decade sold millions of physical boxes for Christmas gifting — each one a sturdy retail package containing exactly one piece of paper and a disc slot with nothing in it.",
+      "alt": "Rockstar Games store notice reading 'Physical (Code-in-Box) Version Available — Physical versions will only contain a download code inside the box. A disc will not be included in the box' next to a small GTA 6 PS5 box image",
+      "source": "https://maketecheasier.com/gta-6-boxed-edition-no-disc/",
+      "credit": "Rockstar Games / Make Tech Easier",
+      "license": "editorial — © Rockstar Games",
+      "key": "2026-12-29-b"
     }
   ]
 }
