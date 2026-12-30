@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
-      "file": "candidate-a.png",
-      "tagline": "Startup says your dog needs a brain scanner to know if they're happy",
-      "story": "Woofen announced an 8-channel gel-free EEG cap for dogs in December 2026, debuting at CES 2027 (January 6–9), claiming 86% accuracy at classifying a dog's mood as 'positive, neutral, or negative' — trained on 480,000 recordings from 33 breeds; no price announced, Kickstarter planned for Q2 2027.",
-      "why_funny": "Humans have spent millennia learning to read dogs' emotions from their tail and ears, but apparently what was really missing was a 170-gram helmet with 8 electrodes and an AI to tell you your Lab is 'neutral.'",
-      "alt": "Yellow Labrador Retriever walking indoors with a white Woofen EEG brain-monitoring cap fitted over its head, the cap covered with circular gel-free electrode sensors, while a woman kneels beside it",
-      "source": "https://giznewsdaily.com/woofen-to-make-global-debut-at-ces-2027-with-eeg-cap-for-dog-health",
-      "credit": "Woofen / Inkorr.com",
-      "license": "editorial — © Woofen",
-      "key": "2026-12-29-a"
+      "file": "candidate-a.jpg",
+      "tagline": "Dyson made a $500 toothbrush with a camera — that leaked, was pulled from stores, and needs special toothpaste",
+      "story": "Dyson's CameraJet toothbrush has a camera and water jet on the brush head to 'detect gaps between teeth' — but it also requires Dyson's own non-foaming toothpaste (not sold in the US) so the camera can see, comes with a 12-inch dock that doesn't fit beside a sink, was pulled from stores in September after units leaked water into the battery, and just returned to shelves in mid-December 2026.",
+      "why_funny": "Dyson looked at a toothbrush — a device that works fine with bristles and two minutes of your time — and thought 'what this needs is a camera, a proprietary toothpaste subscription, and a dock the size of a small appliance.'",
+      "alt": "Close-up of the Dyson CameraJet electric toothbrush head showing a small camera lens and water-jet nozzle mounted in the brush, with LED light and bristles visible",
+      "source": "https://shopping.yahoo.com/health/dental/articles/dyson-camerajet-review-feature-packed-113000545.html",
+      "credit": "Dyson / CNET",
+      "license": "editorial — © Dyson",
+      "key": "2026-12-30-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "The 'physical copy' of GTA 6 has no disc — just a download code and an empty slot",
-      "story": "Rockstar launched GTA 6 on November 19, 2026 with a 'Physical (Code-in-Box)' PS5 edition — the box holds a download code, an empty disc slot, and a poster; some Christmas 2026 gift recipients found codes missing or already redeemed, and in Japan the codes expire 170 days after purchase.",
-      "why_funny": "The most-anticipated game launch in a decade sold millions of physical boxes for Christmas gifting — each one a sturdy retail package containing exactly one piece of paper and a disc slot with nothing in it.",
-      "alt": "Rockstar Games store notice reading 'Physical (Code-in-Box) Version Available — Physical versions will only contain a download code inside the box. A disc will not be included in the box' next to a small GTA 6 PS5 box image",
-      "source": "https://maketecheasier.com/gta-6-boxed-edition-no-disc/",
-      "credit": "Rockstar Games / Make Tech Easier",
-      "license": "editorial — © Rockstar Games",
-      "key": "2026-12-29-b"
+      "tagline": "Meta's $299 Tamagotchi AI gadget — Gizmodo review: 'made me feel like a chump'",
+      "story": "Meta launched the Muse Charm in December 2026 — a $299 stopwatch-sized device with a 2-inch screen, two cameras, and AI assistance that can order food and book haircuts, but cannot make phone calls, following the failed footsteps of the Humane AI Pin and Rabbit R1.",
+      "why_funny": "Meta's pitch for the Muse Charm is essentially 'pay $299 for a Tamagotchi-shaped device to do the AI things your phone already does for free, but now you have a tiny screen and no ability to call anyone.'",
+      "alt": "Meta Muse Charm device shown next to a classic Tamagotchi, with both devices similar in shape and size, the Charm showing a small OLED screen with Meta's interface",
+      "source": "https://www.androidheadlines.com/2026/12/meta-muse-charm-ai-gadget-price-launch.html",
+      "credit": "Meta / Android Headlines",
+      "license": "editorial — © Meta",
+      "key": "2026-12-30-b"
     }
   ]
 }
