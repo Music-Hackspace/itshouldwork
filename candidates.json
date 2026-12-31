@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "Dyson made a $500 toothbrush with a camera — that leaked, was pulled from stores, and needs special toothpaste",
-      "story": "Dyson's CameraJet toothbrush has a camera and water jet on the brush head to 'detect gaps between teeth' — but it also requires Dyson's own non-foaming toothpaste (not sold in the US) so the camera can see, comes with a 12-inch dock that doesn't fit beside a sink, was pulled from stores in September after units leaked water into the battery, and just returned to shelves in mid-December 2026.",
-      "why_funny": "Dyson looked at a toothbrush — a device that works fine with bristles and two minutes of your time — and thought 'what this needs is a camera, a proprietary toothpaste subscription, and a dock the size of a small appliance.'",
-      "alt": "Close-up of the Dyson CameraJet electric toothbrush head showing a small camera lens and water-jet nozzle mounted in the brush, with LED light and bristles visible",
-      "source": "https://shopping.yahoo.com/health/dental/articles/dyson-camerajet-review-feature-packed-113000545.html",
-      "credit": "Dyson / CNET",
-      "license": "editorial — © Dyson",
-      "key": "2026-12-30-a"
+      "tagline": "Amazon's $75 wristband built a dossier on you — and everyone you talked to",
+      "story": "In December 2026, BBC journalist Thomas Germain wore Amazon's Bee Frontier AI wristband for weeks and found it had assembled a detailed profile including his salary, medication dosages, and intimate details of his sex life — all gathered from conversations with people who never agreed to be recorded; the LED indicator is green (not red) and barely noticeable.",
+      "why_funny": "Amazon's answer to 'what if we gave everyone a listening device?' was a $75 wristband described by researchers as building a 'CIA-style dossier' on your life, and their response to 'what about the barista?' was that users are responsible for following the law.",
+      "alt": "Person pressing the button on a small pink Amazon Bee Frontier AI wristband worn on their wrist in a café setting, with the clip-on version of the device also visible on the table beside a smartphone",
+      "source": "https://futurism.com/artificial-intelligence/amazons-always-listening-smart-watch-detailed-profiles",
+      "credit": "Futurism / Amazon",
+      "license": "editorial — © Amazon / Futurism",
+      "key": "2026-12-31-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "Meta's $299 Tamagotchi AI gadget — Gizmodo review: 'made me feel like a chump'",
-      "story": "Meta launched the Muse Charm in December 2026 — a $299 stopwatch-sized device with a 2-inch screen, two cameras, and AI assistance that can order food and book haircuts, but cannot make phone calls, following the failed footsteps of the Humane AI Pin and Rabbit R1.",
-      "why_funny": "Meta's pitch for the Muse Charm is essentially 'pay $299 for a Tamagotchi-shaped device to do the AI things your phone already does for free, but now you have a tiny screen and no ability to call anyone.'",
-      "alt": "Meta Muse Charm device shown next to a classic Tamagotchi, with both devices similar in shape and size, the Charm showing a small OLED screen with Meta's interface",
-      "source": "https://www.androidheadlines.com/2026/12/meta-muse-charm-ai-gadget-price-launch.html",
-      "credit": "Meta / Android Headlines",
-      "license": "editorial — © Meta",
-      "key": "2026-12-30-b"
+      "tagline": "Samsung's 'world record' 1,100Hz gaming monitor only hits that speed at 720p",
+      "story": "On December 27, 2026, Samsung Display announced a 27-inch QD-OLED gaming panel hitting 1,100Hz — but TFTCentral confirmed it only achieves that rate at 1280×720 resolution; at its native 2560×1440 it maxes out at 600Hz, so the headline spec works only at the resolution of a standard-definition TV.",
+      "why_funny": "Samsung omitted the resolution drop from their own press release; a third-party reviewer had to find it, revealing 'the world's fastest OLED gaming monitor' is fastest only in the mode no gamer would actually use.",
+      "alt": "Samsung Display marketing graphic showing two transparent glass panel renders of different sizes — a large 1440p panel on the right and a small 720p panel on the left — with the text '1,100 Hz at 720p' in cyan lettering against a dark background",
+      "source": "https://heyday.news/articles/samsung-display-1100-hz-qd-oled-720p-ces-2027-0961320a",
+      "credit": "Samsung Display / heyday.news",
+      "license": "editorial — © Samsung Display",
+      "key": "2026-12-31-b"
     }
   ]
 }
