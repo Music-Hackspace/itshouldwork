@@ -1,6 +1,17 @@
 {
-  "count": 209,
+  "count": 210,
   "photos": [
+    {
+      "date": "2026-12-31",
+      "alt": "Samsung Display marketing graphic showing two transparent glass panel renders of different sizes \u2014 a large 1440p panel on the right and a small 720p panel on the left \u2014 with the text '1,100 Hz at 720p' in cyan lettering against a dark background",
+      "source": "https://heyday.news/articles/samsung-display-1100-hz-qd-oled-720p-ces-2027-0961320a",
+      "credit": "Samsung Display / heyday.news",
+      "license": "editorial \u2014 \u00a9 Samsung Display",
+      "story": "On December 27, 2026, Samsung Display announced a 27-inch QD-OLED gaming panel hitting 1,100Hz \u2014 but TFTCentral confirmed it only achieves that rate at 1280\u00d7720 resolution; at its native 2560\u00d71440 it maxes out at 600Hz, so the headline spec works only at the resolution of a standard-definition TV.",
+      "why_funny": "Samsung omitted the resolution drop from their own press release; a third-party reviewer had to find it, revealing 'the world's fastest OLED gaming monitor' is fastest only in the mode no gamer would actually use.",
+      "id": "05b4670e49",
+      "file": "archive/2026-12-31-05b4670e49.jpg"
+    },
     {
       "date": "2026-12-30",
       "alt": "Meta Muse Charm device shown next to a classic Tamagotchi, with both devices similar in shape and size, the Charm showing a small OLED screen with Meta's interface",
