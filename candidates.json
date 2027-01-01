@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "Amazon's $75 wristband built a dossier on you — and everyone you talked to",
-      "story": "In December 2026, BBC journalist Thomas Germain wore Amazon's Bee Frontier AI wristband for weeks and found it had assembled a detailed profile including his salary, medication dosages, and intimate details of his sex life — all gathered from conversations with people who never agreed to be recorded; the LED indicator is green (not red) and barely noticeable.",
-      "why_funny": "Amazon's answer to 'what if we gave everyone a listening device?' was a $75 wristband described by researchers as building a 'CIA-style dossier' on your life, and their response to 'what about the barista?' was that users are responsible for following the law.",
-      "alt": "Person pressing the button on a small pink Amazon Bee Frontier AI wristband worn on their wrist in a café setting, with the clip-on version of the device also visible on the table beside a smartphone",
-      "source": "https://futurism.com/artificial-intelligence/amazons-always-listening-smart-watch-detailed-profiles",
-      "credit": "Futurism / Amazon",
-      "license": "editorial — © Amazon / Futurism",
-      "key": "2026-12-31-a"
+      "tagline": "Fiat recalled 137 Topolinos for doors that fly open — the rope-door version? Fine",
+      "story": "In December 2026, Fiat issued NHTSA recall 26V802 for 137 of its 2026 Topolino minicars because misaligned door latches can cause a door to swing open while driving; the Dolce Vita trim, which replaces doors with decorative ropes, is specifically excluded from the recall because it has no latches to fail.",
+      "why_funny": "Fiat's door-safety recall exempts the version of the car that has ropes instead of doors — the one that looks less safe is actually the one that passed the door-safety test.",
+      "alt": "Two red-and-black Fiat Topolino minicars parked side by side at the sea — the left one has proper doors, the right one has a rope chain stretched across the open doorway instead",
+      "source": "https://jalopnik.com/2345914/fiat-recalls-137-topolinos-doors-might-open-without-warning",
+      "credit": "Fiat / Stellantis via Jalopnik",
+      "license": "editorial — © Fiat / Stellantis",
+      "key": "2027-01-01-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "Samsung's 'world record' 1,100Hz gaming monitor only hits that speed at 720p",
-      "story": "On December 27, 2026, Samsung Display announced a 27-inch QD-OLED gaming panel hitting 1,100Hz — but TFTCentral confirmed it only achieves that rate at 1280×720 resolution; at its native 2560×1440 it maxes out at 600Hz, so the headline spec works only at the resolution of a standard-definition TV.",
-      "why_funny": "Samsung omitted the resolution drop from their own press release; a third-party reviewer had to find it, revealing 'the world's fastest OLED gaming monitor' is fastest only in the mode no gamer would actually use.",
-      "alt": "Samsung Display marketing graphic showing two transparent glass panel renders of different sizes — a large 1440p panel on the right and a small 720p panel on the left — with the text '1,100 Hz at 720p' in cyan lettering against a dark background",
-      "source": "https://heyday.news/articles/samsung-display-1100-hz-qd-oled-720p-ces-2027-0961320a",
-      "credit": "Samsung Display / heyday.news",
-      "license": "editorial — © Samsung Display",
-      "key": "2026-12-31-b"
+      "tagline": "Sports sunglasses with 32-person intercom, because cycling needs more meetings",
+      "story": "On December 25, 2026, Esavvo unveiled the Defy smart sports sunglasses ahead of CES 2027: $349 glasses with a 32-person group intercom, real-time translation in 11 languages, 64GB of music storage, and a bone-conduction mic — so cyclists can hold team conference calls at up to 32 km/h.",
+      "why_funny": "Solving the ancient problem of 'I need to talk to 31 other people simultaneously while cycling' with $349 glasses that also store your music and translate 11 languages, because sometimes you're just not in enough meetings.",
+      "alt": "A cyclist wearing a white helmet and blue iridescent Esavvo Defy smart sports sunglasses rides a bike in front of a large sandstone university building on a sunny day",
+      "source": "https://notebookcheck.net/Esavvo-Defy-smart-sunglasses-unveiled-with-on-board-music-32-person-intercom-real-time-translation-and-bone-conducting-mic.1488143.0.html",
+      "credit": "Esavvo / BestForAndroid",
+      "license": "editorial — © Esavvo",
+      "key": "2027-01-01-b"
     }
   ]
 }
