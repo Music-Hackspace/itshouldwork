@@ -1,6 +1,17 @@
 {
-  "count": 210,
+  "count": 211,
   "photos": [
+    {
+      "date": "2027-01-01",
+      "alt": "Two red-and-black Fiat Topolino minicars parked side by side at the sea \u2014 the left one has proper doors, the right one has a rope chain stretched across the open doorway instead",
+      "source": "https://jalopnik.com/2345914/fiat-recalls-137-topolinos-doors-might-open-without-warning",
+      "credit": "Fiat / Stellantis via Jalopnik",
+      "license": "editorial \u2014 \u00a9 Fiat / Stellantis",
+      "story": "In December 2026, Fiat issued NHTSA recall 26V802 for 137 of its 2026 Topolino minicars because misaligned door latches can cause a door to swing open while driving; the Dolce Vita trim, which replaces doors with decorative ropes, is specifically excluded from the recall because it has no latches to fail.",
+      "why_funny": "Fiat's door-safety recall exempts the version of the car that has ropes instead of doors \u2014 the one that looks less safe is actually the one that passed the door-safety test.",
+      "id": "8c70be7a0f",
+      "file": "archive/2027-01-01-8c70be7a0f.jpg"
+    },
     {
       "date": "2026-12-31",
       "alt": "Samsung Display marketing graphic showing two transparent glass panel renders of different sizes \u2014 a large 1440p panel on the right and a small 720p panel on the left \u2014 with the text '1,100 Hz at 720p' in cyan lettering against a dark background",
