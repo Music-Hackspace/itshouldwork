@@ -1,30 +1,30 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "ns": "itshouldwork-org",
   "candidates": [
     {
       "slot": "a",
       "file": "candidate-a.jpg",
-      "tagline": "Fiat recalled 137 Topolinos for doors that fly open — the rope-door version? Fine",
-      "story": "In December 2026, Fiat issued NHTSA recall 26V802 for 137 of its 2026 Topolino minicars because misaligned door latches can cause a door to swing open while driving; the Dolce Vita trim, which replaces doors with decorative ropes, is specifically excluded from the recall because it has no latches to fail.",
-      "why_funny": "Fiat's door-safety recall exempts the version of the car that has ropes instead of doors — the one that looks less safe is actually the one that passed the door-safety test.",
-      "alt": "Two red-and-black Fiat Topolino minicars parked side by side at the sea — the left one has proper doors, the right one has a rope chain stretched across the open doorway instead",
-      "source": "https://jalopnik.com/2345914/fiat-recalls-137-topolinos-doors-might-open-without-warning",
-      "credit": "Fiat / Stellantis via Jalopnik",
-      "license": "editorial — © Fiat / Stellantis",
-      "key": "2027-01-01-a"
+      "tagline": "Meet Orbi: the robot 'pet' you have to top up with helium like a birthday balloon",
+      "story": "Ulupia's Orbi is a helium-filled flying 'robot pet' debuting at CES 2027 that floats around your home with flapping wings and blinking eyes — but needs both manual battery charging AND helium top-ups to stay airborne.",
+      "why_funny": "A 'companion robot' you must refill at the party-supply store perfectly captures the gap between AI companion promises and balloon-pet reality.",
+      "alt": "A small white blob-shaped robot with tiny wings and cute dot eyes hovering in mid-air against a warm beige background, looking like an animated cloud creature",
+      "source": "https://gsmglobalnews.com/article/d20270102-mail-ces-ulupia1.html",
+      "credit": "Ulupia / GSM Global News",
+      "license": "editorial — © Ulupia",
+      "key": "2027-01-02-a"
     },
     {
       "slot": "b",
       "file": "candidate-b.jpg",
-      "tagline": "Sports sunglasses with 32-person intercom, because cycling needs more meetings",
-      "story": "On December 25, 2026, Esavvo unveiled the Defy smart sports sunglasses ahead of CES 2027: $349 glasses with a 32-person group intercom, real-time translation in 11 languages, 64GB of music storage, and a bone-conduction mic — so cyclists can hold team conference calls at up to 32 km/h.",
-      "why_funny": "Solving the ancient problem of 'I need to talk to 31 other people simultaneously while cycling' with $349 glasses that also store your music and translate 11 languages, because sometimes you're just not in enough meetings.",
-      "alt": "A cyclist wearing a white helmet and blue iridescent Esavvo Defy smart sports sunglasses rides a bike in front of a large sandstone university building on a sunny day",
-      "source": "https://notebookcheck.net/Esavvo-Defy-smart-sunglasses-unveiled-with-on-board-music-32-person-intercom-real-time-translation-and-bone-conducting-mic.1488143.0.html",
-      "credit": "Esavvo / BestForAndroid",
-      "license": "editorial — © Esavvo",
-      "key": "2027-01-01-b"
+      "tagline": "8BitDo's $200 Riviera keyboard looks like a 1950s dream car — and it only works on Windows",
+      "story": "8BitDo launched a $200 retro keyboard set styled after a 1950s Buick Riviera, designed by Hartmut Esslinger — the legend behind Apple's 1980s design language — and it is Windows-only.",
+      "why_funny": "Apple's most famous designer made a vintage-car-themed keyboard that can't connect to a Mac, at a price that assumes you seriously need this.",
+      "alt": "A cream and burgundy mechanical keyboard with sky-blue chassis edges shaped like 1950s car fins, photographed on a dark wood desk surrounded by vintage Mac hardware and a toy car",
+      "source": "https://gizmodo.com/best-gadgets-december-2026-2000858234",
+      "credit": "8BitDo / Gizmodo",
+      "license": "editorial — © 8BitDo",
+      "key": "2027-01-02-b"
     }
   ]
 }
